@@ -1,0 +1,4433 @@
+[
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=P%2Ftj4CJFkaJ70UvEyYJSGw%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/23/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 1815 EUR; Estado: RES",
+    "title": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Propietarios Plaza Luis Parada nº 2, de Jerez de la Frontera.",
+    "updated": "2026-10-31T17:44:21.885+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/23/2025",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Propietarios Plaza Luis Parada nº 2, de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 2196,
+    "TaxExclusiveAmount": 1815,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-07-06",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B02663250",
+        "PartyName": "GENERAL ELEVADORES XXI S.L",
+        "TaxExclusiveAmount": 1815,
+        "PayableAmount": 2196
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xdh%2Fnse5ZbzCfVQHDepjGQ%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/22/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 1815 EUR; Estado: RES",
+    "title": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Propietarios Plaza Luis Parada nº 1, de Jerez de la Frontera.",
+    "updated": "2026-10-31T17:32:00.532+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/22/2025",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Propietarios Plaza Luis Parada nº 1, de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 2196,
+    "TaxExclusiveAmount": 1815,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-07-06",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B02663250",
+        "PartyName": "GENERAL ELEVADORES XXI S.L",
+        "TaxExclusiveAmount": 1815,
+        "PayableAmount": 2196
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gWJH7Epjp7C9Hd5zqvq9cg%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/21/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 2044.87 EUR; Estado: RES",
+    "title": "Prestación del servicio de adecuación del ascensor existente en la Comunidad de Propietarios Plaza José Guerra Carretero nº 3 de Jerez de la Frontera.",
+    "updated": "2026-10-31T17:20:17.139+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/21/2025",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Prestación del servicio de adecuación del ascensor existente en la Comunidad de Propietarios Plaza José Guerra Carretero nº 3 de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 2474,
+    "TaxExclusiveAmount": 2044,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-07-21",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A29018637",
+        "PartyName": "A Embarba S.A.",
+        "TaxExclusiveAmount": 2044,
+        "PayableAmount": 2474
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hk%2BO%2BalTAaW5HQrHoP3G5A%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/20/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 10788.62 EUR; Estado: RES",
+    "title": "Prestación del servicio de adecuación del ascensor existente en la Comunidad de Propietarios Plaza José Guerra Carretero nº 2 de Jerez de la Frontera.",
+    "updated": "2026-10-31T17:12:53.289+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/20/2025",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Prestación del servicio de adecuación del ascensor existente en la Comunidad de Propietarios Plaza José Guerra Carretero nº 2 de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 13054,
+    "TaxExclusiveAmount": 10788,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-07-21",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A29018637",
+        "PartyName": "A Embarba S.A.",
+        "TaxExclusiveAmount": 10788,
+        "PayableAmount": 13054
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sOsWY5ZfyJdeKgd8LfVV9g%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/19/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 10788.62 EUR; Estado: RES",
+    "title": "Prestación del servicio de reparación y adecuación del ascensor existente en la Comunidad de Propietarios José Guerra Carretero nº 1 de Jerez de la Frontera.",
+    "updated": "2026-10-31T17:01:58.205+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/19/2025",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Prestación del servicio de reparación y adecuación del ascensor existente en la Comunidad de Propietarios José Guerra Carretero nº 1 de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 13054,
+    "TaxExclusiveAmount": 10788,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A29018637",
+        "PartyName": "A Embarba S.A.",
+        "TaxExclusiveAmount": 10788,
+        "PayableAmount": 13054
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=87aPfRl8dro7u6%2B%2FR7DUoA%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/18/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 3950 EUR; Estado: RES",
+    "title": "Prestación del servicio de adaptación normativa y adecuación técnica de los dos ascensores existentes en la Comunidad de Arrendatarios Hermano Adrián 2 (Portales 1 y 2), de Jerez de la Frontera.",
+    "updated": "2026-10-30T21:20:35.849+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/18/2025",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Prestación del servicio de adaptación normativa y adecuación técnica de los dos ascensores existentes en la Comunidad de Arrendatarios Hermano Adrián 2 (Portales 1 y 2), de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 4779,
+    "TaxExclusiveAmount": 3950,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-26",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A28011153",
+        "PartyName": "OTIS Mobility, S.A",
+        "TaxExclusiveAmount": 3950,
+        "PayableAmount": 4779
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yPxewZpcZ7LN3k3tjedSGw%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/17/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 493.48 EUR; Estado: RES",
+    "title": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Inquilinos Calle Nueva 33-35, de Jerez de la Frontera.",
+    "updated": "2026-10-30T21:11:35.160+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/17/2025",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Inquilinos Calle Nueva 33-35, de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 597,
+    "TaxExclusiveAmount": 493,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-26",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A28011153",
+        "PartyName": "OTIS Mobility, S.A",
+        "TaxExclusiveAmount": 493,
+        "PayableAmount": 597
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yK8gT4oQIvi5HQrHoP3G5A%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/16/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 2436 EUR; Estado: RES",
+    "title": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Inquilinos Calle Cristal 5-7, de Jerez de la Frontera.",
+    "updated": "2026-10-30T21:02:36.200+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/16/2025",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Inquilinos Calle Cristal 5-7, de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 2947,
+    "TaxExclusiveAmount": 2436,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-26",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A28011153",
+        "PartyName": "OTIS Mobility, S.A",
+        "TaxExclusiveAmount": 2436,
+        "PayableAmount": 2947
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JItk1hNVYSjCfVQHDepjGQ%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/15/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 1600 EUR; Estado: RES",
+    "title": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Arrendatarios Cerrofrutos 2, sita en Avenida de la Libertad, Bloque 1, de Jerez de la Frontera.",
+    "updated": "2026-10-30T20:52:28.378+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/15/2025",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Arrendatarios Cerrofrutos 2, sita en Avenida de la Libertad, Bloque 1, de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 1936,
+    "TaxExclusiveAmount": 1600,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A28011153",
+        "PartyName": "OTIS Mobility, S.A",
+        "TaxExclusiveAmount": 1600,
+        "PayableAmount": 1936
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZEBQPnJVE82LAncw3qdZkA%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/14/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 1603.75 EUR; Estado: RES",
+    "title": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Arrendatarios Cerrofrutos 2, sita en Avenida de la Libertad nº 1, Portal 6, de Jerez de la Frontera.",
+    "updated": "2026-10-30T20:42:14.091+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/14/2025",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Arrendatarios Cerrofrutos 2, sita en Avenida de la Libertad nº 1, Portal 6, de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 1940,
+    "TaxExclusiveAmount": 1603,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-25",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A28011153",
+        "PartyName": "OTIS Mobility, S.A",
+        "TaxExclusiveAmount": 1603,
+        "PayableAmount": 1940
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Vg53ehjadOvL1rX3q%2FMAPA%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/13/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 2908.75 EUR; Estado: RES",
+    "title": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Arrendatarios Cerrofrutos 2, sita en Avenida de la Libertad, Bloque 4, de Jerez de la Frontera.",
+    "updated": "2026-10-30T17:34:54.477+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/13/2025",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Arrendatarios Cerrofrutos 2, sita en Avenida de la Libertad, Bloque 4, de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 3519,
+    "TaxExclusiveAmount": 2908,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-24",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A28011153",
+        "PartyName": "OTIS Mobility, S.A",
+        "TaxExclusiveAmount": 2908,
+        "PayableAmount": 3519
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oppHGqWrZQBLAIVZdUs8KA%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/12/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 818.75 EUR; Estado: RES",
+    "title": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Arrendatarios Cerrofrutos 2, sita en Avenida de la Libertad, Bloque 4, de Jerez de la Frontera.",
+    "updated": "2026-10-30T17:26:30.149+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/12/2025",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Arrendatarios Cerrofrutos 2, sita en Avenida de la Libertad, Bloque 4, de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 990,
+    "TaxExclusiveAmount": 818,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A28011153",
+        "PartyName": "OTIS Mobility, S.A",
+        "TaxExclusiveAmount": 818,
+        "PayableAmount": 990
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=j%2BJok5BJYrisNfRW6APEDw%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/11/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 2580 EUR; Estado: RES",
+    "title": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Arrendatarios Cerrofrutos 2, sita en Avenida de la Libertad, Bloque 2, de Jerez de la Frontera.",
+    "updated": "2026-10-30T17:17:01.459+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/11/2025",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Arrendatarios Cerrofrutos 2, sita en Avenida de la Libertad, Bloque 2, de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 3121,
+    "TaxExclusiveAmount": 2580,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-24",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A28011153",
+        "PartyName": "OTIS Mobility, S.A",
+        "TaxExclusiveAmount": 2580,
+        "PayableAmount": 3121
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FNd5R9fCGvlVYjgxA4nMUw%3D%3D",
+    "summary": "Id licitación: 89193511; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 1250 EUR; Estado: RES",
+    "title": "Obras de reparación en Cl Tio Juane nº 2, 1º H, Jerez de la Frontera",
+    "updated": "2026-10-30T14:44:15.416+01:00",
+    "ContractFolderID": "89193511",
+    "DurationMeasure": "5",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Cl Tio Juane nº 2, 1º H, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 1512,
+    "TaxExclusiveAmount": 1250,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-05",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B09738964",
+        "PartyName": "RAUL C&R, S.L.",
+        "TaxExclusiveAmount": 1250,
+        "PayableAmount": 1512
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yE6NYaJG%2B9TzAq95uGTrDQ%3D%3D",
+    "summary": "Id licitación: 88249441; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 410 EUR; Estado: RES",
+    "title": "Obras de reparación en Av. de la Libertad nº 1, Ptal. 1, 1º C (Rs. Nuevo Cerrofruto), Jerez de la Frontera",
+    "updated": "2026-10-30T14:38:32.971+01:00",
+    "ContractFolderID": "88249441",
+    "DurationMeasure": "2",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Av. de la Libertad nº 1, Ptal. 1, 1º C (Rs. Nuevo Cerrofruto), Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 496,
+    "TaxExclusiveAmount": 410,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-05-29",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11701372",
+        "PartyName": "RAGES OBRAS Y CONSTRUCCIONES, S.L.",
+        "TaxExclusiveAmount": 410,
+        "PayableAmount": 496
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cv8nxu0LYXSAAM7L03kM8A%3D%3D",
+    "summary": "Id licitación: 88090571; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 1337.48 EUR; Estado: RES",
+    "title": "Obras de reparación en Cl José Cabral Galafate nº 3, Comunidad General (RS. Oriente), Jerez de la Frontera",
+    "updated": "2026-10-30T14:32:11.279+01:00",
+    "ContractFolderID": "88090571",
+    "DurationMeasure": "3",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Cl José Cabral Galafate nº 3, Comunidad General (RS. Oriente), Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 1618,
+    "TaxExclusiveAmount": 1337,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-03",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B09738964",
+        "PartyName": "RAUL C&R, S.L.",
+        "TaxExclusiveAmount": 1337,
+        "PayableAmount": 1618
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rCp3029nEZtSYrkJkLlFdw%3D%3D",
+    "summary": "Id licitación: 89324622; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 394 EUR; Estado: RES",
+    "title": "Obras de reparación en Cl Azucena nº 1, 1º C, Jerez de la Frontera",
+    "updated": "2026-10-30T14:24:46.518+01:00",
+    "ContractFolderID": "89324622",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Cl Azucena nº 1, 1º C, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 476,
+    "TaxExclusiveAmount": 394,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-01",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11681988",
+        "PartyName": "GESMACONT, S.L.",
+        "TaxExclusiveAmount": 394,
+        "PayableAmount": 476
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nEF%2BXRFdt57s%2BnLj3vAg5A%3D%3D",
+    "summary": "Id licitación: 89151132; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 5182.75 EUR; Estado: RES",
+    "title": "Obras de reparación en Pz. José Ramón Fernández-Lira nº 1, 2º D (Conjunto RS. Calipso), Jerez de la Frontera",
+    "updated": "2026-10-30T14:19:35.334+01:00",
+    "ContractFolderID": "89151132",
+    "DurationMeasure": "5",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Pz. José Ramón Fernández-Lira nº 1, 2º D (Conjunto RS. Calipso), Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 6271,
+    "TaxExclusiveAmount": 5182,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-01",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "31658123A",
+        "PartyName": "DIAZ BEATO ANTOLIN",
+        "TaxExclusiveAmount": 5182,
+        "PayableAmount": 6271
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yuy%2FzXnTj0kXhk1FZxEyvw%3D%3D",
+    "summary": "Id licitación: 89391218; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 2841.02 EUR; Estado: RES",
+    "title": "Obras de reparación en Av. Rey Juan Carlos I  nº 9, 3º D (Res. Dédalo), Jerez de la Frontera ",
+    "updated": "2026-10-30T14:12:59.737+01:00",
+    "ContractFolderID": "89391218",
+    "DurationMeasure": "5",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Av. Rey Juan Carlos I  nº 9, 3º D (Res. Dédalo), Jerez de la Frontera ",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 3437,
+    "TaxExclusiveAmount": 2841,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-05-26",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "31658123A",
+        "PartyName": "DIAZ BEATO ANTOLIN",
+        "TaxExclusiveAmount": 2841,
+        "PayableAmount": 3437
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zXNwHyDxbAeGCFcHcNGIlQ%3D%3D",
+    "summary": "Id licitación: 88432873; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 410 EUR; Estado: RES",
+    "title": "Obras de reparación en Pz. José Ramón Fernández Lira nº 3, bajo A (Conjunto Rs. Calipso), Jerez de la Frontera",
+    "updated": "2026-10-30T14:01:49.978+01:00",
+    "ContractFolderID": "88432873",
+    "DurationMeasure": "2",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Pz. José Ramón Fernández Lira nº 3, bajo A (Conjunto Rs. Calipso), Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 496,
+    "TaxExclusiveAmount": 410,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-05-26",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "31658123A",
+        "PartyName": "DIAZ BEATO ANTOLIN",
+        "TaxExclusiveAmount": 410,
+        "PayableAmount": 496
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FYz3WoFRQn07%2B9FIQYNjeQ%3D%3D",
+    "summary": "Id licitación: 77623869; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 650 EUR; Estado: RES",
+    "title": "Obras de reparación en Cl Vista Alegre nº 1, Garaje (Estancia Barrera), Jerez de la Frontera",
+    "updated": "2026-10-30T13:52:14.990+01:00",
+    "ContractFolderID": "77623869",
+    "DurationMeasure": "3",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Cl Vista Alegre nº 1, Garaje (Estancia Barrera), Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 715,
+    "TaxExclusiveAmount": 650,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-04-30",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11681988",
+        "PartyName": "GESMACONT, S.L.",
+        "TaxExclusiveAmount": 650,
+        "PayableAmount": 715
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=zO6AqvLo2NcadbH3CysQuQ%3D%3D",
+    "summary": "Id licitación: 87406485; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 3890.21 EUR; Estado: RES",
+    "title": "Obras de reparación en Pz. José Guerra Carretero nº 6, 1º A, Jerez de la Frontera",
+    "updated": "2026-10-30T13:45:31.008+01:00",
+    "ContractFolderID": "87406485",
+    "DurationMeasure": "5",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Pz. José Guerra Carretero nº 6, 1º A, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 4707,
+    "TaxExclusiveAmount": 3890,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-05-06",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11681988",
+        "PartyName": "GESMACONT, S.L.",
+        "TaxExclusiveAmount": 3890,
+        "PayableAmount": 4707
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=4XXGQ0GNZX%2Fua%2Fi14w%2FPLA%3D%3D",
+    "summary": "Id licitación: 84562296; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 567.05 EUR; Estado: RES",
+    "title": "Obras de reparación en Cl Obispo Cirarda nº 6, bajo D, Jerez de la Frontera",
+    "updated": "2026-10-30T13:38:17.862+01:00",
+    "ContractFolderID": "84562296",
+    "DurationMeasure": "3",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Cl Obispo Cirarda nº 6, bajo D, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 686,
+    "TaxExclusiveAmount": 567,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-05-04",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B09738964",
+        "PartyName": "RAUL C&R, S.L.",
+        "TaxExclusiveAmount": 567,
+        "PayableAmount": 686
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=5l3ms%2FdSweC5HQrHoP3G5A%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/29/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 2863 EUR; Estado: RES",
+    "title": "Suministro e instalación de nuevas luminarias y proyectores LED destinados a la renovación del alumbrado exterior de la Comunidad de Propietarios Vistalegre 1, de Jerez de la Frontera.",
+    "updated": "2026-11-01T11:27:22.267+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/29/2025",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro e instalación de nuevas luminarias y proyectores LED destinados a la renovación del alumbrado exterior de la Comunidad de Propietarios Vistalegre 1, de Jerez de la Frontera.",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 3464,
+    "TaxExclusiveAmount": 2863,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-07-08",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "31724889T",
+        "PartyName": "ANGEL VARGAS CEBALLOS",
+        "TaxExclusiveAmount": 2863,
+        "PayableAmount": 3464
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=otnLeZbq%2BKbE6P%2FuLemXRw%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/28/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 5382.12 EUR; Estado: RES",
+    "title": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Propietarios Tío Juane, 8, de Jerez de la Frontera.",
+    "updated": "2026-11-01T11:05:29.156+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/28/2025",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Propietarios Tío Juane, 8, de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 6512,
+    "TaxExclusiveAmount": 5382,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-09-02",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A29018637",
+        "PartyName": "A Embarba S.A.",
+        "TaxExclusiveAmount": 5382,
+        "PayableAmount": 6512
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1%2BtTgZdvZPe2gkLQ8TeYKA%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/27/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 6705.83 EUR; Estado: RES",
+    "title": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Propietarios Obispo Cirarda, 10, de Jerez de la Frontera.",
+    "updated": "2026-11-01T10:55:29.938+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/27/2025",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Propietarios Obispo Cirarda, 10, de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 8114,
+    "TaxExclusiveAmount": 6705,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-09-02",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A29018637",
+        "PartyName": "A Embarba S.A.",
+        "TaxExclusiveAmount": 6705,
+        "PayableAmount": 8114
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=roQ%2BsdX8si9%2FR5QFTlaM4A%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/26/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 1340.3 EUR; Estado: RES",
+    "title": "Prestación del servicio de modernización y adecuación técnica del ascensor existente en la Comunidad de Propietarios Plaza Luis Parada nº 5, de Jerez de la Frontera.",
+    "updated": "2026-11-01T10:46:03.872+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/26/2025",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Prestación del servicio de modernización y adecuación técnica del ascensor existente en la Comunidad de Propietarios Plaza Luis Parada nº 5, de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 1621,
+    "TaxExclusiveAmount": 1340,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-07-30",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11833209",
+        "PartyName": "CIASUR ELEVADORES S.L",
+        "TaxExclusiveAmount": 1340,
+        "PayableAmount": 1621
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WOS00GecJWseC9GJQOEBkQ%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/25/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 1815 EUR; Estado: RES",
+    "title": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Propietarios Plaza Luis Parada, Bloque 4, de Jerez de la Frontera.",
+    "updated": "2026-11-01T10:34:12.442+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/25/2025",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Propietarios Plaza Luis Parada, Bloque 4, de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 2196,
+    "TaxExclusiveAmount": 1815,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-07-06",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B02663250",
+        "PartyName": "GENERAL ELEVADORES XXI S.L",
+        "TaxExclusiveAmount": 1815,
+        "PayableAmount": 2196
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=S7pfMDRhbEXIGlsa0Wad%2Bw%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/24/2025; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 1815 EUR; Estado: RES",
+    "title": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Propietarios Plaza Luis Parada, Bloque 3, de Jerez de la Frontera.",
+    "updated": "2026-11-01T10:25:07.081+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/24/2025",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Prestación del servicio de adaptación normativa y adecuación técnica del ascensor existente en la Comunidad de Propietarios Plaza Luis Parada, Bloque 3, de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 2196,
+    "TaxExclusiveAmount": 1815,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-07-07",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B02663250",
+        "PartyName": "GENERAL ELEVADORES XXI S.L",
+        "TaxExclusiveAmount": 1815,
+        "PayableAmount": 2196
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IRkkpdT%2Fb0SAAM7L03kM8A%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/1965; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 3700 EUR; Estado: RES",
+    "title": "Servicio de arqueología para la realización de una actividad arqueológica preventiva mediante cuatro sondeos arqueológicos en la Plaza de la Constitución barriada de La Plata, en el marco del Plan de Actuación Integrado La cultura como motor del cambio, cofinanciado en un 85 % por FEDER y en un 15 % por el Ayuntamiento de Jerez.",
+    "updated": "2026-11-03T14:04:27.714+01:00",
+    "ContractFolderID": "ASUECO 2026/1965",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de arqueología para la realización de una actividad arqueológica preventiva mediante cuatro sondeos arqueológicos en la Plaza de la Constitución barriada de La Plata, en el marco del Plan de Actuación Integrado La cultura como motor del cambio, cofinanciado en un 85 % por FEDER y en un 15 % por el Ayuntamiento de Jerez.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 4477,
+    "TaxExclusiveAmount": 3700,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-10-29",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "31728054Z",
+        "PartyName": "JUAN LUIS TORREÑO PIÑERO",
+        "TaxExclusiveAmount": 3700,
+        "PayableAmount": 4477
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GRlO5fGsKvY7%2B9FIQYNjeQ%3D%3D",
+    "summary": "Id licitación: 89832306; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 6039 EUR; Estado: RES",
+    "title": "Obras de reparación en Calle Palma nº 6, 2º D, Jerez de la Frontera",
+    "updated": "2026-11-03T13:58:46.784+01:00",
+    "ContractFolderID": "89832306",
+    "DurationMeasure": "5",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Calle Palma nº 6, 2º D, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 7307,
+    "TaxExclusiveAmount": 6039,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-22",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11681988",
+        "PartyName": "GESMACONT, S.L.",
+        "TaxExclusiveAmount": 6039,
+        "PayableAmount": 7307
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=63oPcJ8%2FwSWFlFRHfEzEaw%3D%3D",
+    "summary": "Id licitación: 88351638; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 449 EUR; Estado: RES",
+    "title": "Obras de reparación en Calle Lechugas nº 2, Pta. 8, Jerez de la Frontera",
+    "updated": "2026-11-03T13:48:19.105+01:00",
+    "ContractFolderID": "88351638",
+    "DurationMeasure": "2",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Calle Lechugas nº 2, Pta. 8, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 543,
+    "TaxExclusiveAmount": 449,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-12",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11681988",
+        "PartyName": "GESMACONT, S.L.",
+        "TaxExclusiveAmount": 449,
+        "PayableAmount": 543
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=9ZBtQdw8FdgQyBAnWzHfCg%3D%3D",
+    "summary": "Id licitación: 89406569; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 480 EUR; Estado: RES",
+    "title": "Obras de reparación en Calle Lechugas nº 2, Pta. 4, Jerez de la Frontera",
+    "updated": "2026-11-03T13:39:48.305+01:00",
+    "ContractFolderID": "89406569",
+    "DurationMeasure": "2",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Calle Lechugas nº 2, Pta. 4, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 580,
+    "TaxExclusiveAmount": 480,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-08",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B09738964",
+        "PartyName": "RAUL C&R, S.L.",
+        "TaxExclusiveAmount": 480,
+        "PayableAmount": 580
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sQC1oxDuxmd9PLkba5eRog%3D%3D",
+    "summary": "Id licitación: 89133281; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 2866.72 EUR; Estado: RES",
+    "title": "Obras de reparación en Pza. Maestro Teofilo Azabal, Blq. 15, 5º B, Jerez de la Frontera",
+    "updated": "2026-11-03T13:33:07.347+01:00",
+    "ContractFolderID": "89133281",
+    "DurationMeasure": "5",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Pza. Maestro Teofilo Azabal, Blq. 15, 5º B, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 3468,
+    "TaxExclusiveAmount": 2866,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-08",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11681988",
+        "PartyName": "GESMACONT, S.L.",
+        "TaxExclusiveAmount": 2866,
+        "PayableAmount": 3468
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=o3npeQ6Mdyt%2FR5QFTlaM4A%3D%3D",
+    "summary": "Id licitación: 89775167; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 50 EUR; Estado: RES",
+    "title": "Obras de reparación en Calle Curtidores nº1, Jerez de la Frontera",
+    "updated": "2026-11-03T13:22:53.058+01:00",
+    "ContractFolderID": "89775167",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Calle Curtidores nº1, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 60,
+    "TaxExclusiveAmount": 50,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-05",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11681988",
+        "PartyName": "GESMACONT, S.L.",
+        "TaxExclusiveAmount": 50,
+        "PayableAmount": 60
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=TkFNgRonndY36J9Lctlsuw%3D%3D",
+    "summary": "Id licitación: 89640276; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 800 EUR; Estado: RES",
+    "title": "Obras de reparación en Calle Cruza del Canto nº 3, Ptal. 3, bajo D, Jerez de la Frontera",
+    "updated": "2026-11-03T13:16:16.457+01:00",
+    "ContractFolderID": "89640276",
+    "DurationMeasure": "3",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Calle Cruza del Canto nº 3, Ptal. 3, bajo D, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 968,
+    "TaxExclusiveAmount": 800,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-05",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11701372",
+        "PartyName": "RAGES OBRAS Y CONSTRUCCIONES, S.L.",
+        "TaxExclusiveAmount": 800,
+        "PayableAmount": 968
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=48Z3IdkYQWU2wEhQbcAqug%3D%3D",
+    "summary": "Id licitación: 89436868; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 890 EUR; Estado: RES",
+    "title": "Obras de reparación en Calle Azorín nº 16, 2º C, Jerez de la Frontera",
+    "updated": "2026-11-03T13:09:35.020+01:00",
+    "ContractFolderID": "89436868",
+    "DurationMeasure": "3",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Calle Azorín nº 16, 2º C, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 1076,
+    "TaxExclusiveAmount": 890,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-05",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B09738964",
+        "PartyName": "RAUL C&R, S.L.",
+        "TaxExclusiveAmount": 890,
+        "PayableAmount": 1076
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GHTTbbQyx%2BLN3k3tjedSGw%3D%3D",
+    "summary": "Id licitación: 89304779; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 1729 EUR; Estado: RES",
+    "title": "Obras de reparación en Pza. Poeta Miguel Ramos Camacho nº 1, Zonas Comunes, Jerez de la Frontera",
+    "updated": "2026-11-03T13:02:32.148+01:00",
+    "ContractFolderID": "89304779",
+    "DurationMeasure": "5",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Pza. Poeta Miguel Ramos Camacho nº 1, Zonas Comunes, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 2092,
+    "TaxExclusiveAmount": 1729,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-06-05",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11681988",
+        "PartyName": "GESMACONT, S.L.",
+        "TaxExclusiveAmount": 1729,
+        "PayableAmount": 2092
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aomdOWmAUtkl5NjlNci%2BtA%3D%3D",
+    "summary": "Id licitación: 90919643; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 850 EUR; Estado: RES",
+    "title": "Obras de reparación en Cl Tío Juane nº 2, 1º H, Jerez de la Frontera",
+    "updated": "2026-11-04T14:48:01.854+01:00",
+    "ContractFolderID": "90919643",
+    "DurationMeasure": "3",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Cl Tío Juane nº 2, 1º H, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 1028,
+    "TaxExclusiveAmount": 850,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-09-30",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B09738964",
+        "PartyName": "RAUL C&R, S.L.",
+        "TaxExclusiveAmount": 850,
+        "PayableAmount": 1028
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=A%2FR5wOfqpb7i0Kd8%2Brcp6w%3D%3D",
+    "summary": "Id licitación: 88107007; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 692.12 EUR; Estado: RES",
+    "title": "Obras de reparación en Pz. José Ramón Fernández-Lira nº 7, 1º E, Conjunto Residencial Calipso, Jerez de la Frontera",
+    "updated": "2026-11-04T14:37:24.792+01:00",
+    "ContractFolderID": "88107007",
+    "DurationMeasure": "3",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Pz. José Ramón Fernández-Lira nº 7, 1º E, Conjunto Residencial Calipso, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 952,
+    "TaxExclusiveAmount": 692,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-09-25",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B09738964",
+        "PartyName": "RAUL C&R, S.L.",
+        "TaxExclusiveAmount": 692,
+        "PayableAmount": 952
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=eWUbyIChpJuLAncw3qdZkA%3D%3D",
+    "summary": "Id licitación: 87568734; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 780 EUR; Estado: RES",
+    "title": "Obras de reparación en Cl Pavía nº 3, 2º C, Jerez de la Frontera",
+    "updated": "2026-11-04T14:33:32.544+01:00",
+    "ContractFolderID": "87568734",
+    "DurationMeasure": "3",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Cl Pavía nº 3, 2º C, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 943,
+    "TaxExclusiveAmount": 780,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-09-21",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11701372",
+        "PartyName": "RAGES OBRAS Y CONSTRUCCIONES, S.L.",
+        "TaxExclusiveAmount": 780,
+        "PayableAmount": 943
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=hutmf6dru5d%2BF6L2uCfUWg%3D%3D",
+    "summary": "Id licitación: 88559837; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 2280 EUR; Estado: RES",
+    "title": "Obras de reparación en Cl Hidalgo nº 7, Bda. Rural Lomopardo, Los Repastaderos, Jerez de la frontera",
+    "updated": "2026-11-04T14:28:44.396+01:00",
+    "ContractFolderID": "88559837",
+    "DurationMeasure": "5",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Cl Hidalgo nº 7, Bda. Rural Lomopardo, Los Repastaderos, Jerez de la frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 2758,
+    "TaxExclusiveAmount": 2280,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-09-17",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "D09738964",
+        "PartyName": "RAUL C&R, S.L.",
+        "TaxExclusiveAmount": 2280,
+        "PayableAmount": 2758
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rdlU%2BFkxRgEIYE3ZiZ%2BxmQ%3D%3D",
+    "summary": "Id licitación: 86241156; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 1150 EUR; Estado: RES",
+    "title": "Obras de reparación en Cl Azorín nº 2, Bajo A, Garaje nº 77, Jerez de la Frontera",
+    "updated": "2026-11-04T14:23:59.550+01:00",
+    "ContractFolderID": "86241156",
+    "DurationMeasure": "5",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Cl Azorín nº 2, Bajo A, Garaje nº 77, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 1391,
+    "TaxExclusiveAmount": 1150,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-09-17",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11701372",
+        "PartyName": "RAGES OBRAS Y CONSTRUCCIONES, S.L.",
+        "TaxExclusiveAmount": 1150,
+        "PayableAmount": 1391
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aSvM4S4cyjY%2FbjW6njtWLw%3D%3D",
+    "summary": "Id licitación: 91127599; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 551 EUR; Estado: RES",
+    "title": "Obras de reparación en Cl Obispo Cirarda nº 24, 2º A, Los Olivos, Jerez de la Frontera",
+    "updated": "2026-11-04T14:18:48.246+01:00",
+    "ContractFolderID": "91127599",
+    "DurationMeasure": "3",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Cl Obispo Cirarda nº 24, 2º A, Los Olivos, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 666,
+    "TaxExclusiveAmount": 551,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-09-15",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11681988",
+        "PartyName": "GESMACONT, S.L.",
+        "TaxExclusiveAmount": 551,
+        "PayableAmount": 666
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=rc4jZFZV1fCqb7rCcv76BA%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/1986; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 7434.19 EUR; Estado: RES",
+    "title": "Servicio de dinamización y actividades comunitarias en barrios",
+    "updated": "2026-11-04T14:15:51.000+01:00",
+    "ContractFolderID": "ASUECO-2026/1986",
+    "DurationMeasure": "2",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de dinamización y actividades comunitarias en barrios",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 8995,
+    "TaxExclusiveAmount": 7434,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11975117",
+        "PartyName": "BEME TRAVELS AND EVENTS S.L.U.",
+        "TaxExclusiveAmount": 7434,
+        "PayableAmount": 8995
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=eS8D4D49us22gkLQ8TeYKA%3D%3D",
+    "summary": "Id licitación: 90638601; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 3526.05 EUR; Estado: RES",
+    "title": "Obras de reparación en Cl Palma nº 6, 2º D, Jerez de la Frontera",
+    "updated": "2026-11-04T14:12:23.652+01:00",
+    "ContractFolderID": "90638601",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Cl Palma nº 6, 2º D, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 4266,
+    "TaxExclusiveAmount": 3526,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-09-07",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B09738964",
+        "PartyName": "RAUL C&R, S.L.",
+        "TaxExclusiveAmount": 3526,
+        "PayableAmount": 4266
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UYdrsuIP7Nx6nTs9LZ9RhQ%3D%3D",
+    "summary": "Id licitación: 91011145; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 3042.33 EUR; Estado: RES",
+    "title": "Obras de reparación en Calle Azorín nº 2, 1º A, Jerez de la Frontera",
+    "updated": "2026-11-04T14:07:33.154+01:00",
+    "ContractFolderID": "91011145",
+    "DurationMeasure": "10",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Calle Azorín nº 2, 1º A, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 3681,
+    "TaxExclusiveAmount": 3042,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-09-04",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11701372",
+        "PartyName": "RAGES OBRAS Y CONSTRUCCIONES, S.L.",
+        "TaxExclusiveAmount": 3042,
+        "PayableAmount": 3681
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3XXSzFnoH%2BHs%2BnLj3vAg5A%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2004; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 9980 EUR; Estado: RES",
+    "title": "Servicio de difusión y publicidad en la revista especial nacional Escápate Cerca + Viajar y en soportes digitales y papel del grupo El Correo de Andalucía",
+    "updated": "2026-11-04T13:58:16.100+01:00",
+    "ContractFolderID": "ASUECO-2026/2004",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de difusión y publicidad en la revista especial nacional Escápate Cerca + Viajar y en soportes digitales y papel del grupo El Correo de Andalucía",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 12075,
+    "TaxExclusiveAmount": 9980,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B65117350",
+        "PartyName": "PRENSA IBÉRICA NETWORK, S.L.",
+        "TaxExclusiveAmount": 9980,
+        "PayableAmount": 12075
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ad34uZBzUbB9PLkba5eRog%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/1999; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 9915 EUR; Estado: RES",
+    "title": "Servicio de difusión y publicidad en la revista recetario gastronómico del Grupo Joly",
+    "updated": "2026-11-04T13:06:27.973+01:00",
+    "ContractFolderID": "ASUECO-2026/1999",
+    "DurationMeasure": "8",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de difusión y publicidad en la revista recetario gastronómico del Grupo Joly",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 11997,
+    "TaxExclusiveAmount": 9915,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11000221",
+        "PartyName": "FEDERICO JOLY Y CÍA, S.L.",
+        "TaxExclusiveAmount": 9915,
+        "PayableAmount": 11997
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=xyLOhhWiinW2gkLQ8TeYKA%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/1970; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 213.12 EUR; Estado: RES",
+    "title": "Servicio de publicación en prensa del anuncio de modificación Ordenanza Fiscal General",
+    "updated": "2026-11-04T12:50:17.979+01:00",
+    "ContractFolderID": "ASUECO-2026/1970",
+    "DurationMeasure": "8",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de publicación en prensa del anuncio de modificación Ordenanza Fiscal General",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 257,
+    "TaxExclusiveAmount": 213,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A11628732",
+        "PartyName": "DIARIO DE JEREZ, S.A.",
+        "TaxExclusiveAmount": 213,
+        "PayableAmount": 257
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=vsM7SYRiYd56nTs9LZ9RhQ%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/1982; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 3500 EUR; Estado: RES",
+    "title": "Contrato basado en acuerdo marco para el servicio de coordinación en materia de seguridad y salud en fase de ejecución de la obra de Rehabilitación, restauración y conservación de la Casa Palacio de Riquelme. Fases I y II. Espacio Cultural Riquelme.",
+    "updated": "2026-11-04T12:46:28.030+01:00",
+    "ContractFolderID": "ASUECO 2026/1982",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Contrato basado en acuerdo marco para el servicio de coordinación en materia de seguridad y salud en fase de ejecución de la obra de Rehabilitación, restauración y conservación de la Casa Palacio de Riquelme. Fases I y II. Espacio Cultural Riquelme.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 4235,
+    "TaxExclusiveAmount": 3500,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A97050165",
+        "PartyName": "Q SAFETY BY QUIRÓN PREVENCIÓN, S.A.",
+        "TaxExclusiveAmount": 3500,
+        "PayableAmount": 4235
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BVDyfVt8MmJt5r0ngvMetA%3D%3D",
+    "summary": "Id licitación: 90495306; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 1750.52 EUR; Estado: RES",
+    "title": "Obras de reparación en Cl Hiedra nº 10, 2º C, Jerez de la Frontera",
+    "updated": "2026-11-04T11:42:55.145+01:00",
+    "ContractFolderID": "90495306",
+    "DurationMeasure": "5",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Cl Hiedra nº 10, 2º C, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 2118,
+    "TaxExclusiveAmount": 1750,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-08-31",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11681988",
+        "PartyName": "GESMACONT, S.L.",
+        "TaxExclusiveAmount": 1750,
+        "PayableAmount": 2118
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6438ZrYi5%2B3zAq95uGTrDQ%3D%3D",
+    "summary": "Id licitación: 90931218; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 80 EUR; Estado: RES",
+    "title": "Obras de reparación en Cl José Cabral Galafate nº 3, Ptal. 3, Bajo I, Residencial Oriente, Jerez de la Frontera",
+    "updated": "2026-11-04T11:33:19.022+01:00",
+    "ContractFolderID": "90931218",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Cl José Cabral Galafate nº 3, Ptal. 3, Bajo I, Residencial Oriente, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 96,
+    "TaxExclusiveAmount": 80,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-08-24",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11681988",
+        "PartyName": "GESMACONT, S.L.",
+        "TaxExclusiveAmount": 80,
+        "PayableAmount": 96
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cWSw3lg8aY5PpzdqOdhuWg%3D%3D",
+    "summary": "Id licitación: 90988029; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 2372.56 EUR; Estado: RES",
+    "title": "Obras de reparación en Av. de la Libertad nº 1, Ptal. 1, 2º C, Nuevo Cerrofruto, Jerez de la Frontera",
+    "updated": "2026-11-04T11:27:33.202+01:00",
+    "ContractFolderID": "90988029",
+    "DurationMeasure": "5",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Av. de la Libertad nº 1, Ptal. 1, 2º C, Nuevo Cerrofruto, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 2870,
+    "TaxExclusiveAmount": 2372,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-08-21",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11681988",
+        "PartyName": "GESMACONT, S.L.",
+        "TaxExclusiveAmount": 2372,
+        "PayableAmount": 2870
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=WBbFe3VXuAHkY6rls5tG9A%3D%3D",
+    "summary": "Id licitación: 90901905; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 175.4 EUR; Estado: RES",
+    "title": "Obras de reparación en Av. Tomás García Figueras, nº 1 D, Local, Grupo 102 viviendas, Jerez de la Frontera",
+    "updated": "2026-11-04T11:14:13.059+01:00",
+    "ContractFolderID": "90901905",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Av. Tomás García Figueras, nº 1 D, Local, Grupo 102 viviendas, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 212,
+    "TaxExclusiveAmount": 175,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-08-18",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11681988",
+        "PartyName": "GESMACONT, S.L.",
+        "TaxExclusiveAmount": 175,
+        "PayableAmount": 212
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dB03dYax5KEtm4eBPtV6eQ%3D%3D",
+    "summary": "Id licitación: 88173196; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 375 EUR; Estado: RES",
+    "title": "Obras de reparación en Pz. Poeta Miguel Ramos Camacho nº 3, Blq. 3, 2º A, Jerez de la Frontera",
+    "updated": "2026-11-04T11:08:12.757+01:00",
+    "ContractFolderID": "88173196",
+    "DurationMeasure": "2",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Pz. Poeta Miguel Ramos Camacho nº 3, Blq. 3, 2º A, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 453,
+    "TaxExclusiveAmount": 375,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-08-18",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11681988",
+        "PartyName": "GESMACONT, S.L.",
+        "TaxExclusiveAmount": 375,
+        "PayableAmount": 453
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=S2eLz3r7Z8CExvMJXBMHHQ%3D%3D",
+    "summary": "Id licitación: 90477168; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 9657.14 EUR; Estado: RES",
+    "title": "Obras de reparación en Cl Lechugas nº 2, Pta. 1, Jerez de la Frontera",
+    "updated": "2026-11-04T11:01:25.229+01:00",
+    "ContractFolderID": "90477168",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Cl Lechugas nº 2, Pta. 1, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 11685,
+    "TaxExclusiveAmount": 9657,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-07-27",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11681988",
+        "PartyName": "GESMACONT, S.L.",
+        "TaxExclusiveAmount": 9657,
+        "PayableAmount": 11685
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EcKUCWnRL7nXOjazN1Dw9Q%3D%3D",
+    "summary": "Id licitación: 88313275; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 1328.04 EUR; Estado: RES",
+    "title": "Obras de reparación en Cl Zahara nº 47, zonas comunes, Jerez de la Frontera",
+    "updated": "2026-11-04T10:56:31.012+01:00",
+    "ContractFolderID": "88313275",
+    "DurationMeasure": "5",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Cl Zahara nº 47, zonas comunes, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 1606,
+    "TaxExclusiveAmount": 1328,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-07-27",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B09738964",
+        "PartyName": "RAUL C&R, S.L.",
+        "TaxExclusiveAmount": 1328,
+        "PayableAmount": 1606
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Mr4aW5R0t2K2gkLQ8TeYKA%3D%3D",
+    "summary": "Id licitación: 88562233; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 322.02 EUR; Estado: RES",
+    "title": "Obras de reparación en Cl Vista Alegre nº 1, esc. 2, 3º C, Estancia Barrera, Jerez de la Frontera",
+    "updated": "2026-11-04T10:48:36.212+01:00",
+    "ContractFolderID": "88562233",
+    "DurationMeasure": "2",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Cl Vista Alegre nº 1, esc. 2, 3º C, Estancia Barrera, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 389,
+    "TaxExclusiveAmount": 322,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-07-06",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B09738964",
+        "PartyName": "RAUL C&R, S.L.",
+        "TaxExclusiveAmount": 322,
+        "PayableAmount": 389
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=lhLpRYDQcZ0ZDGvgaZEVxQ%3D%3D",
+    "summary": "Id licitación: 87537265; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 700 EUR; Estado: RES",
+    "title": "Obras de reparación en Calle Tío Juane nº 2, local, Jerez de la Frontera",
+    "updated": "2026-11-04T10:36:37.607+01:00",
+    "ContractFolderID": "87537265",
+    "DurationMeasure": "3",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Obras de reparación en Calle Tío Juane nº 2, local, Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 847,
+    "TaxExclusiveAmount": 700,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-07-02",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B11701372",
+        "PartyName": "RAGES OBRAS Y CONSTRUCCIONES, S.L.",
+        "TaxExclusiveAmount": 700,
+        "PayableAmount": 847
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=h1G7%2B4hIVKc36J9Lctlsuw%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/1974; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 1120 EUR; Estado: RES",
+    "title": "Servicio de Visita Adaptada a las Salinas de Chiclana, con motivo del Día de la Discapacidad.",
+    "updated": "2026-11-05T12:01:25.572+01:00",
+    "ContractFolderID": "ASUECO 2026/1974",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de Visita Adaptada a las Salinas de Chiclana, con motivo del Día de la Discapacidad.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 1120,
+    "TaxExclusiveAmount": 1120,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11522851",
+        "PartyName": "ALEMA, TURISMO Y MEDIO AMBIENTE, S.L.,",
+        "TaxExclusiveAmount": 1120,
+        "PayableAmount": 1120
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oHDuofYTa3mExvMJXBMHHQ%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/1971; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 1239 EUR; Estado: RES",
+    "title": "Merchandasing Actos Discapacidad.",
+    "updated": "2026-11-05T11:48:04.419+01:00",
+    "ContractFolderID": "ASUECO 2026/1971",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Merchandasing Actos Discapacidad.",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 1499,
+    "TaxExclusiveAmount": 1239,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "G11610078",
+        "PartyName": "AFANAS JEREZ",
+        "TaxExclusiveAmount": 1239,
+        "PayableAmount": 1499
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GcYSOdMK1eM36J9Lctlsuw%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/1969; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 420 EUR; Estado: RES",
+    "title": "Suministro mediante Arrendamiento de plataforma Elevadora Soportes Exposición Claustros Sto. Domingo.",
+    "updated": "2026-11-05T11:34:38.436+01:00",
+    "ContractFolderID": "ASUECO 2026/1969",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro mediante Arrendamiento de plataforma Elevadora Soportes Exposición Claustros Sto. Domingo.",
+    "TypeCode": "1",
+    "SubTypeCode": "1",
+    "TotalAmount": 508,
+    "TaxExclusiveAmount": 420,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11676806",
+        "PartyName": "ALQUIVALLE, S.L.U.",
+        "TaxExclusiveAmount": 420,
+        "PayableAmount": 508
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gn6LUMMtVk0QyBAnWzHfCg%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/1967; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 826.45 EUR; Estado: RES",
+    "title": "Talleres Realidad Virtual Día Discapacidad.",
+    "updated": "2026-11-05T11:16:45.387+01:00",
+    "ContractFolderID": "ASUECO 2026/1967",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Talleres Realidad Virtual Día Discapacidad.",
+    "TypeCode": "2",
+    "SubTypeCode": "26",
+    "TotalAmount": 1000,
+    "TaxExclusiveAmount": 826,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B72463631",
+        "PartyName": "MINIFUNKIDS, S.L.",
+        "TaxExclusiveAmount": 826,
+        "PayableAmount": 1000
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=3KFKDxvAt03E6P%2FuLemXRw%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/1992; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 5000 EUR; Estado: RES",
+    "title": "Servicio de  Difusión y Promoción institucional con motivo de la celebración de la Magna Rural de Jerez 2026.",
+    "updated": "2026-11-05T10:32:21.357+01:00",
+    "ContractFolderID": "ASUECO 2026/1992",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de  Difusión y Promoción institucional con motivo de la celebración de la Magna Rural de Jerez 2026.",
+    "TypeCode": "2",
+    "SubTypeCode": "13",
+    "TotalAmount": 6050,
+    "TaxExclusiveAmount": 5000,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11839818",
+        "PartyName": "XEREZMANÍA PRODUCCIONES, S.L., ",
+        "TaxExclusiveAmount": 5000,
+        "PayableAmount": 6050
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gC9%2Ba%2By5zdBt5r0ngvMetA%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2008; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 2269.01 EUR; Estado: RES",
+    "title": "Seguros de Responsabilidad Civil y accidentes colectivos para la actividad Encuentro de Hermandades y Agrupaciones Parroquiales representativas de la zona Rural de Jerez.",
+    "updated": "2026-11-05T10:17:14.787+01:00",
+    "ContractFolderID": "ASUECO 2026/2008",
+    "DurationMeasure": "4",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Seguros de Responsabilidad Civil y accidentes colectivos para la actividad Encuentro de Hermandades y Agrupaciones Parroquiales representativas de la zona Rural de Jerez.",
+    "TypeCode": "2",
+    "SubTypeCode": "6",
+    "TotalAmount": 2269,
+    "TaxExclusiveAmount": 2269,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "2",
+        "PartyIdentification": "A28229599",
+        "PartyName": "MAPFRE VIDA, S.A. DE SEGUROS Y REASEGUROS SOBRE LA VIDA HUMANA",
+        "TaxExclusiveAmount": 1674,
+        "PayableAmount": 1674
+      },
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "2",
+        "PartyIdentification": "A28141935",
+        "PartyName": "MAPFRE CÍA Seguros y Reaseguros, S.A.",
+        "TaxExclusiveAmount": 594,
+        "PayableAmount": 594
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ZSryjTqBJmb9pbnDwlaUlg%3D%3D",
+    "summary": "Id licitación: EMUVIJESA/JUR/30/2026; Órgano de Contratación: Gerencia de la Empresa Municipal de la Vivienda de Jerez, S.A.; Importe: 31498.16 EUR; Estado: RES",
+    "title": "Ejecución de las obras de reparación e impermeabilización de las zonas de cubierta correspondientes a las viviendas 5º A y 5º C del bloque 3 de la avenida Tomás García Figueras, conforme a los informes técnicos, mediciones y presupuestos.",
+    "updated": "2026-11-05T10:12:16.003+01:00",
+    "ContractFolderID": "EMUVIJESA/JUR/30/2026",
+    "DurationMeasure": "3",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Ejecución de las obras de reparación e impermeabilización de las zonas de cubierta correspondientes a las viviendas 5º A y 5º C del bloque 3 de la avenida Tomás García Figueras, conforme a los informes técnicos, mediciones y presupuestos.",
+    "TypeCode": "3",
+    "SubTypeCode": "4545",
+    "TotalAmount": 38112,
+    "TaxExclusiveAmount": 31498,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "2",
+        "PartyIdentification": "B11681988",
+        "PartyName": "GES-MACONT, S.L.U",
+        "TaxExclusiveAmount": 31498,
+        "PayableAmount": 38112
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=D%2FE0kBfeZE7pxJFXpLZ%2B2A%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/1964; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 3758.37 EUR; Estado: RES",
+    "title": "Suministro destinado a la Campaña de Sensibilización 25 N.",
+    "updated": "2026-11-05T09:59:05.412+01:00",
+    "ContractFolderID": "ASUECO 2026/1964",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro destinado a la Campaña de Sensibilización 25 N.",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 4547,
+    "TaxExclusiveAmount": 3758,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11827631",
+        "PartyName": "MIDAS PUBLICIDAD, S.L.",
+        "TaxExclusiveAmount": 3758,
+        "PayableAmount": 4547
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=D6bcIJQXn1ES7pcxhTeWOg%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/1954; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 595.9 EUR; Estado: RES",
+    "title": "Suministro Trofeos II Concurso Villancicos Escolares.",
+    "updated": "2026-11-05T09:47:25.638+01:00",
+    "ContractFolderID": "ASUECO 2026/1954",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro Trofeos II Concurso Villancicos Escolares.",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 721,
+    "TaxExclusiveAmount": 595,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B37564002",
+        "PartyName": "IMAGINACIÓN AZUL, S.L.",
+        "TaxExclusiveAmount": 595,
+        "PayableAmount": 721
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yaPNkj9qBG0tm4eBPtV6eQ%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2006; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 12000 EUR; Estado: RES",
+    "title": "Servicio de acompañamiento musical encuentro de hermandades zona rural",
+    "updated": "2026-11-05T08:16:31.995+01:00",
+    "ContractFolderID": "ASUECO-2026/2006",
+    "DurationMeasure": "8",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de acompañamiento musical encuentro de hermandades zona rural",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 12000,
+    "TaxExclusiveAmount": 12000,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "4",
+        "PartyIdentification": "G11949989",
+        "PartyName": "Agrupación Musical San Juan",
+        "TaxExclusiveAmount": 3100,
+        "PayableAmount": 3100
+      },
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "4",
+        "PartyIdentification": "G56635766",
+        "PartyName": "Agrupación de música La Sentencia",
+        "TaxExclusiveAmount": 3400,
+        "PayableAmount": 3400
+      },
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "4",
+        "PartyIdentification": "G67709014",
+        "PartyName": "Asociación Músico-Cultural Banda de CC y TT Stmo Xto de la Caridad de Jerez de la Frontera",
+        "TaxExclusiveAmount": 3500,
+        "PayableAmount": 3500
+      },
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "4",
+        "PartyIdentification": "G11946076",
+        "PartyName": "Agrupación Musical Virgen de Fátima",
+        "TaxExclusiveAmount": 2000,
+        "PayableAmount": 2000
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2BC8QyRoOi3c7%2B9FIQYNjeQ%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/1972; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 1468 EUR; Estado: RES",
+    "title": "Servicio de organización de la actividad Escuela de Padres y Madres para familias con menores con motivo de la celebración del XXIII Ciclo de Actos de la Discapacidad",
+    "updated": "2026-11-05T08:11:30.234+01:00",
+    "ContractFolderID": "ASUECO-2026/1972",
+    "DurationMeasure": "8",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de organización de la actividad Escuela de Padres y Madres para familias con menores con motivo de la celebración del XXIII Ciclo de Actos de la Discapacidad",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 1776,
+    "TaxExclusiveAmount": 1468,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "G11628252",
+        "PartyName": "UPACESUR EDUCA",
+        "TaxExclusiveAmount": 1468,
+        "PayableAmount": 1776
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=BQVtXjrCtsBt5r0ngvMetA%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2033; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 7120.79 EUR; Estado: RES",
+    "title": "Servicio integral de organización de la IV Jornada de Patrimonio Histórico Cultural de El Torno",
+    "updated": "2026-11-06T14:33:12.045+01:00",
+    "ContractFolderID": "ASUECO-2026/2033",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio integral de organización de la IV Jornada de Patrimonio Histórico Cultural de El Torno",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 8616,
+    "TaxExclusiveAmount": 7120,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-06",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11892031",
+        "PartyName": "VACAS Y RATONES, Comunicación y marketing a medida, S.L.U.",
+        "TaxExclusiveAmount": 7120,
+        "PayableAmount": 8616
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sXTKL4%2B1Dx%2FN3k3tjedSGw%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2037; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 4132.23 EUR; Estado: RES",
+    "title": "Patrocinio publicitario para el evento \"Sabores Solidarios\".",
+    "updated": "2026-11-06T13:27:56.017+01:00",
+    "ContractFolderID": "ASUECO 2026/2037",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Patrocinio publicitario para el evento \"Sabores Solidarios\".",
+    "TypeCode": "2",
+    "SubTypeCode": "26",
+    "TotalAmount": 5000,
+    "TaxExclusiveAmount": 4132,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-06",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "R1100223E",
+        "PartyName": "PARROQUIA NTRA SEÑORA DE FÁTIMA",
+        "TaxExclusiveAmount": 4132,
+        "PayableAmount": 5000
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kHXeYXQ2hFm5HQrHoP3G5A%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2049; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 1050 EUR; Estado: RES",
+    "title": "Servicio de coro de acompañamiento musical de la misa pontifical del Encuentro de hermandades y agrupaciones parroquiales representativas de la zona rural de Jerez.",
+    "updated": "2026-11-06T13:21:55.608+01:00",
+    "ContractFolderID": "ASUECO 2026/2049",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de coro de acompañamiento musical de la misa pontifical del Encuentro de hermandades y agrupaciones parroquiales representativas de la zona rural de Jerez.",
+    "TypeCode": "2",
+    "SubTypeCode": "26",
+    "TotalAmount": 1050,
+    "TaxExclusiveAmount": 1050,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-06",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "G67697540",
+        "PartyName": "Asociación Coro Capilla San Pedro Nolasco",
+        "TaxExclusiveAmount": 1050,
+        "PayableAmount": 1050
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7Y%2FwalwJgogzjChw4z%2FXvw%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/1968; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 2755 EUR; Estado: RES",
+    "title": "Suministro de 19 vinilos informativos de acceso a los espacios expositivos para las actividades programadas durante la navidad.",
+    "updated": "2026-11-06T11:00:32.941+01:00",
+    "ContractFolderID": "ASUECO 2026/1968",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro de 19 vinilos informativos de acceso a los espacios expositivos para las actividades programadas durante la navidad.",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 3333,
+    "TaxExclusiveAmount": 2755,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11689254",
+        "PartyName": "RÓTULOS DORANTES, S.L.",
+        "TaxExclusiveAmount": 2755,
+        "PayableAmount": 3333
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=T%2BN6nIJ8QzGP66GS%2BONYvQ%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/1996; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 11901 EUR; Estado: RES",
+    "title": "Servicio de organización del Encuentro Nacional de Clubes de Lectura, en la Sala Paúl los días 5, 6 y 7 de noviembre.",
+    "updated": "2026-11-05T14:42:58.484+01:00",
+    "ContractFolderID": "ASUECO 2026/1996",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de organización del Encuentro Nacional de Clubes de Lectura, en la Sala Paúl los días 5, 6 y 7 de noviembre.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 14400,
+    "TaxExclusiveAmount": 11901,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-03",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "G11850302",
+        "PartyName": "ASOCIACIÓN CULTURAL ATENEO DE JEREZ",
+        "TaxExclusiveAmount": 11901,
+        "PayableAmount": 14400
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=6hWw1l9gBQuGCFcHcNGIlQ%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2012; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 9404 EUR; Estado: RES",
+    "title": "Servicio de desbroce del canal de C/ Cañada Ancha",
+    "updated": "2026-11-09T08:07:01.181+01:00",
+    "ContractFolderID": "ASUECO-2026/2012",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de desbroce del canal de C/ Cañada Ancha",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 11378,
+    "TaxExclusiveAmount": 9404,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-06",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A11613528",
+        "PartyName": "MANUEL ALBA, S.A.",
+        "TaxExclusiveAmount": 9404,
+        "PayableAmount": 11378
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GNwtBCG4MDikU02jNGj1Fw%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2036; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 409 EUR; Estado: RES",
+    "title": "Servicio de conferencia y cata científica-ponencia \"In vino veritas\", dentro del VII Encuentro con el Patrimonio Arqueológico",
+    "updated": "2026-11-09T08:03:24.068+01:00",
+    "ContractFolderID": "ASUECO-2026/2036",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de conferencia y cata científica-ponencia \"In vino veritas\", dentro del VII Encuentro con el Patrimonio Arqueológico",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 494,
+    "TaxExclusiveAmount": 409,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-06",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "45661147Y",
+        "PartyName": "MANUEL LEÓN BÉJAR",
+        "TaxExclusiveAmount": 409,
+        "PayableAmount": 494
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=aQcoSqStaJV4zIRvjBVCSw%3D%3D",
+    "summary": "Id licitación: CAAP-2026/26; Órgano de Contratación: Gerencia de Corporación Municipal de Jerez, S.A. (COMUJESA); Importe: 1167.98 EUR; Estado: RES",
+    "title": "Suministro de dos catalizadores, dos sondas lambda y las juntas necesarias para la reparación del sistema de escape de un vehículo Mercedes-Vito.",
+    "updated": "2026-11-10T14:23:49.147+01:00",
+    "ContractFolderID": "CAAP-2026/26",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro de dos catalizadores, dos sondas lambda y las juntas necesarias para la reparación del sistema de escape de un vehículo Mercedes-Vito.",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 1413,
+    "TaxExclusiveAmount": 1167,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-10",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11913498",
+        "PartyName": "RUBYSAN SUMINISTROS INDUSTRIALES, S.L.",
+        "TaxExclusiveAmount": 1167,
+        "PayableAmount": 1413
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UOMykNGIpFlVYjgxA4nMUw%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2014; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 3675 EUR; Estado: RES",
+    "title": "Suministro de renovación de licencia de software Revit LT y A.E.C. Collection utilizado por personal técnico municipal.",
+    "updated": "2026-11-11T14:52:21.183+01:00",
+    "ContractFolderID": "ASUECO 2026/2014",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro de renovación de licencia de software Revit LT y A.E.C. Collection utilizado por personal técnico municipal.",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 4446,
+    "TaxExclusiveAmount": 3675,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-09",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B23863624",
+        "PartyName": "CADAC IBERIA, S.L.",
+        "TaxExclusiveAmount": 3675,
+        "PayableAmount": 4446
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=VfCDehALx%2BRJ8Trn0ZPzLw%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2034; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 997 EUR; Estado: RES",
+    "title": "Suministro de camisetas con motivo de la celebración del XXIII Ciclo de Actos de la Discapacidad",
+    "updated": "2026-11-12T13:59:33.345+01:00",
+    "ContractFolderID": "ASUECO 2026/2034",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro de camisetas con motivo de la celebración del XXIII Ciclo de Actos de la Discapacidad",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 1206,
+    "TaxExclusiveAmount": 997,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-09",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B02972818",
+        "PartyName": "LASERMANIAS EUROPA, S.L.",
+        "TaxExclusiveAmount": 997,
+        "PayableAmount": 1206
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=p0TjWh%2FqhDfI8aL3PRS10Q%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2031; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 12708.26 EUR; Estado: RES",
+    "title": "Suministro e instalación de equipo para aplicación de biocidas en el sistema de riego del terreno de juego del Estadio Pedro Garrido, para control de la bacteria Legionella",
+    "updated": "2026-11-12T11:19:10.577+01:00",
+    "ContractFolderID": "ASUECO 2026/2031",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro e instalación de equipo para aplicación de biocidas en el sistema de riego del terreno de juego del Estadio Pedro Garrido, para control de la bacteria Legionella",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 15377,
+    "TaxExclusiveAmount": 12708,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-09",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "48885954Y",
+        "PartyName": "JOSE GUILLERMO LANZA DAZA",
+        "TaxExclusiveAmount": 12708,
+        "PayableAmount": 15377
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=8W64hlTxdOYXhk1FZxEyvw%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2070; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 4600 EUR; Estado: RES",
+    "title": "Suministro de licencia programa Virtual Crash 6",
+    "updated": "2026-11-12T10:55:47.098+01:00",
+    "ContractFolderID": "ASUECO-2026/2070",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro de licencia programa Virtual Crash 6",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 5566,
+    "TaxExclusiveAmount": 4600,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-09",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B64757131",
+        "PartyName": "MOMENTUM GABINET D ENGINYERIA, S.L.",
+        "TaxExclusiveAmount": 4600,
+        "PayableAmount": 5566
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1gKWlQtpHdnVGIpKDxgsAQ%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2052; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 900 EUR; Estado: RES",
+    "title": "Servicio de conferencia y presentación del ensayo \"Gaudí, el arquitecto del alma\"",
+    "updated": "2026-11-12T10:48:48.750+01:00",
+    "ContractFolderID": "ASUECO-2026/2052",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de conferencia y presentación del ensayo \"Gaudí, el arquitecto del alma\"",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 900,
+    "TaxExclusiveAmount": 900,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-09",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "46400242L",
+        "PartyName": "José Manuel Almuzara Pérez",
+        "TaxExclusiveAmount": 900,
+        "PayableAmount": 900
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Nl%2FvVMS%2FV%2BSLAncw3qdZkA%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2045; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 14900 EUR; Estado: RES",
+    "title": "Servicio de redacción del plan de seguridad vial de Jerez de la Frontera",
+    "updated": "2026-11-12T10:42:48.488+01:00",
+    "ContractFolderID": "ASUECO-2026/2045",
+    "DurationMeasure": "2",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de redacción del plan de seguridad vial de Jerez de la Frontera",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 18029,
+    "TaxExclusiveAmount": 14900,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-09",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A18211672",
+        "PartyName": "CONTORNO, S.A.",
+        "TaxExclusiveAmount": 14900,
+        "PayableAmount": 18029
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=55DG1c7k2NVVq4S9zvaQpQ%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/1993; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 12000 EUR; Estado: RES",
+    "title": "Servicio de organización integral del programa clases magistrales enogastronómicas en el marco de la capital española de la gastronomía",
+    "updated": "2026-11-12T10:35:00.055+01:00",
+    "ContractFolderID": "ASUECO-2026/1993",
+    "DurationMeasure": "8",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de organización integral del programa clases magistrales enogastronómicas en el marco de la capital española de la gastronomía",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 14520,
+    "TaxExclusiveAmount": 12000,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-09",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "Q1171002G",
+        "PartyName": "CONSEJO REGULADOR DD.O. \"JEREZ-XERES-SHERRY, \"MANZANILLA - SANLUCAR DE BARRAMEDA\" Y \"VINAGRE DE JEREZ\"",
+        "TaxExclusiveAmount": 12000,
+        "PayableAmount": 14520
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0PuDFoVUEbw2wEhQbcAqug%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/1988; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 54.65 EUR; Estado: RES",
+    "title": "Servicio de sustitución de pieza del etilómetro modelo Alcotest 6810",
+    "updated": "2026-11-12T10:18:39.402+01:00",
+    "ContractFolderID": "ASUECO-2026/1988",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de sustitución de pieza del etilómetro modelo Alcotest 6810",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 66,
+    "TaxExclusiveAmount": 54,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-09",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A28063485",
+        "PartyName": "Dräger Hispania S.A.U.",
+        "TaxExclusiveAmount": 54,
+        "PayableAmount": 66
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0em8V4OTy4Pua%2Fi14w%2FPLA%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2051; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 2479.34 EUR; Estado: RES",
+    "title": "Patrocinio de la prueba deportiva XLVI Carrera Popular Ciudad de Jerez",
+    "updated": "2026-11-13T09:54:38.007+01:00",
+    "ContractFolderID": "ASUECO-2026/2051",
+    "DurationMeasure": "8",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Patrocinio de la prueba deportiva XLVI Carrera Popular Ciudad de Jerez",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 3000,
+    "TaxExclusiveAmount": 2479,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-11",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "72479716T",
+        "PartyName": "ALEJANDRO PEREZ GUTIERREZ",
+        "TaxExclusiveAmount": 2479,
+        "PayableAmount": 3000
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mASpm9gRL5r5Rey58Yagpg%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2082; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 10000 EUR; Estado: RES",
+    "title": "Servicio de difusión de la campaña de publicidad \"Noviembre Cultural\" en medio digital",
+    "updated": "2026-11-13T09:50:40.778+01:00",
+    "ContractFolderID": "ASUECO-2026/2082",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de difusión de la campaña de publicidad \"Noviembre Cultural\" en medio digital",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 12100,
+    "TaxExclusiveAmount": 10000,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-11",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11923307",
+        "PartyName": "COMUNICASUR MEDIA, S.L",
+        "TaxExclusiveAmount": 10000,
+        "PayableAmount": 12100
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=dqVaaL%2FTfiS5HQrHoP3G5A%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2010; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 981.82 EUR; Estado: RES",
+    "title": "Servicio para celebrar la muestra de recetas de Comercio Justo.",
+    "updated": "2026-11-13T09:38:38.942+01:00",
+    "ContractFolderID": "ASUECO 2026/2010",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio para celebrar la muestra de recetas de Comercio Justo.",
+    "TypeCode": "2",
+    "SubTypeCode": "26",
+    "TotalAmount": 1080,
+    "TaxExclusiveAmount": 981,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-09",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "G58236803",
+        "PartyName": "INTERMON OXFAM",
+        "TaxExclusiveAmount": 981,
+        "PayableAmount": 1080
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=M146%2FHbdlXrzAq95uGTrDQ%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2002; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 6681 EUR; Estado: RES",
+    "title": "Servicio de reparación del sistema de Proyección de la Sala Compañía.\r\n",
+    "updated": "2026-11-13T09:24:42.200+01:00",
+    "ContractFolderID": "ASUECO 2026/2002",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de reparación del sistema de Proyección de la Sala Compañía.\r\n",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 8084,
+    "TaxExclusiveAmount": 6681,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-09",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "F11751112",
+        "PartyName": "MÁS Q SONIDO, S.C.A.",
+        "TaxExclusiveAmount": 6681,
+        "PayableAmount": 8084
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=tqg5E1tLdwni0Kd8%2Brcp6w%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2043; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 1100 EUR; Estado: RES",
+    "title": "Servicio de Acondicionamiento de la Placa existente en el Alcázar dedicada a Fortún de Torres.",
+    "updated": "2026-11-13T09:01:14.132+01:00",
+    "ContractFolderID": "ASUECO 2026/2043",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de Acondicionamiento de la Placa existente en el Alcázar dedicada a Fortún de Torres.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 1331,
+    "TaxExclusiveAmount": 1100,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-09",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11715349",
+        "PartyName": "MÁRMOLES TORREGLOSA, S.L.",
+        "TaxExclusiveAmount": 1100,
+        "PayableAmount": 1331
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gS0Apl1HMwLXOjazN1Dw9Q%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2040; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 1200 EUR; Estado: RES",
+    "title": "Servicio de concierto correspondiente al ciclo Santa Cecilia, música para todos.",
+    "updated": "2026-11-13T08:48:53.634+01:00",
+    "ContractFolderID": "ASUECO 2026/2040",
+    "DurationMeasure": "2",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de concierto correspondiente al ciclo Santa Cecilia, música para todos.",
+    "TypeCode": "2",
+    "SubTypeCode": "26",
+    "TotalAmount": 1200,
+    "TaxExclusiveAmount": 1200,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-09",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "31665165F",
+        "PartyName": "Cristina Romero Tizón",
+        "TaxExclusiveAmount": 1200,
+        "PayableAmount": 1200
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=US4mM9DYdbmcTfjQf3USOg%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2042; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 909 EUR; Estado: RES",
+    "title": "Adquisición e impresión de material de sensibilización de Comercio Justo",
+    "updated": "2026-11-13T08:26:09.698+01:00",
+    "ContractFolderID": "ASUECO 2026/2042",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Adquisición e impresión de material de sensibilización de Comercio Justo",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 1099,
+    "TaxExclusiveAmount": 909,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-09",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "32081466P",
+        "PartyName": "JUAN MAQUEIRA ATIENZA (MAQUEIRA DISEÑO Y COMUNICACIONES)",
+        "TaxExclusiveAmount": 909,
+        "PayableAmount": 1099
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wmQlveArXxiGCFcHcNGIlQ%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2107; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 7800 EUR; Estado: RES",
+    "title": "Suministro y colocación de la decoración navideña de la fachada del Ayuntamiento de Jerez, en el marco de las actuaciones municipales de promoción y proyección de la ciudad",
+    "updated": "2026-11-17T14:23:44.390+01:00",
+    "ContractFolderID": "ASUECO 2026/2107",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro y colocación de la decoración navideña de la fachada del Ayuntamiento de Jerez, en el marco de las actuaciones municipales de promoción y proyección de la ciudad",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 9438,
+    "TaxExclusiveAmount": 7800,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-11",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "31702666H",
+        "PartyName": "FERNANDO CALDERÓN RODRÍGUEZ",
+        "TaxExclusiveAmount": 7800,
+        "PayableAmount": 9438
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=RA0LSHbtieDzAq95uGTrDQ%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2075; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 495 EUR; Estado: RES",
+    "title": "Servicio de venenciador para Acto Conmemorativo Día Mundial de las Personas con Discapacidad con motivo de la\r\ncelebración del XXIII Ciclo de Actos de la Discapacidad.\r\n",
+    "updated": "2026-11-18T13:11:44.186+01:00",
+    "ContractFolderID": "ASUECO 2026/2075",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de venenciador para Acto Conmemorativo Día Mundial de las Personas con Discapacidad con motivo de la\r\ncelebración del XXIII Ciclo de Actos de la Discapacidad.\r\n",
+    "TypeCode": "2",
+    "SubTypeCode": "25",
+    "TotalAmount": 598,
+    "TaxExclusiveAmount": 495,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11821915",
+        "PartyName": "VENENCIADORES, S.L.",
+        "TaxExclusiveAmount": 495,
+        "PayableAmount": 598
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=gf%2BStmlFLtOopEMYCmrbmw%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2091; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 560 EUR; Estado: RES",
+    "title": "Suministro, mediante alquiler, de estufas de exterior con motivo de la celebración del encuentro navideño de coros de personas mayores",
+    "updated": "2026-11-18T13:04:09.441+01:00",
+    "ContractFolderID": "ASUECO 2026/2091",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro, mediante alquiler, de estufas de exterior con motivo de la celebración del encuentro navideño de coros de personas mayores",
+    "TypeCode": "1",
+    "SubTypeCode": "1",
+    "TotalAmount": 677,
+    "TaxExclusiveAmount": 560,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11674751",
+        "PartyName": "ALQUILERES SOTO ARRIAZA, S.L.",
+        "TaxExclusiveAmount": 560,
+        "PayableAmount": 677
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=IRMvSwL2jMS7JOCXkOhcDg%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2074; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 14851 EUR; Estado: RES",
+    "title": "Suministro mediante  alquiler de maquinaria con motivo de la celebración de Zambombas, en la ciudad de Jerez de la Frontera.",
+    "updated": "2026-11-18T12:54:21.309+01:00",
+    "ContractFolderID": "ASUECO 2026/2074",
+    "DurationMeasure": "2",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro mediante  alquiler de maquinaria con motivo de la celebración de Zambombas, en la ciudad de Jerez de la Frontera.",
+    "TypeCode": "1",
+    "SubTypeCode": "1",
+    "TotalAmount": 17969,
+    "TaxExclusiveAmount": 14851,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11760774",
+        "PartyName": "INTEGRACIÓN DESARROLLO Y MANTENIMIENTO, S.L.,",
+        "TaxExclusiveAmount": 14851,
+        "PayableAmount": 17969
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=nSnNJHMpM7rI8aL3PRS10Q%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2159; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 5930 EUR; Estado: RES",
+    "title": "Suministro y colocación de frontal de cerramiento en zona vestuario en Jefatura de Policía Local",
+    "updated": "2026-11-18T12:46:40.486+01:00",
+    "ContractFolderID": "ASUECO 2026/2159",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro y colocación de frontal de cerramiento en zona vestuario en Jefatura de Policía Local",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 7175,
+    "TaxExclusiveAmount": 5930,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B22645782",
+        "PartyName": "ESDELMA GESTIÓN, S.L.",
+        "TaxExclusiveAmount": 5930,
+        "PayableAmount": 7175
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=mdmUV69aK7r10HRJw8TEnQ%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2138; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 1200 EUR; Estado: RES",
+    "title": "Suministro de 1.000 pines con forma de zambomba, para la celebración de la Zambomba BIC el próximo 12 de diciembre",
+    "updated": "2026-11-18T12:39:54.445+01:00",
+    "ContractFolderID": "ASUECO 2026/2138",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro de 1.000 pines con forma de zambomba, para la celebración de la Zambomba BIC el próximo 12 de diciembre",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 1452,
+    "TaxExclusiveAmount": 1200,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "32069783D",
+        "PartyName": "SUSANA GARCÍA GONZÁLEZ",
+        "TaxExclusiveAmount": 1200,
+        "PayableAmount": 1452
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=qG4s1xpjvDt9PLkba5eRog%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2125; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 14977.66 EUR; Estado: RES",
+    "title": "Suministro, mediante arrendamiento, del escenario y las estructuras para el control y prensa necesarios para el acto del encendido del alumbrado de navidad y el concierto de Así Canta Jerez en Navidad, que se celebrará el próximo 20 de noviembre.",
+    "updated": "2026-11-18T12:34:31.743+01:00",
+    "ContractFolderID": "ASUECO 2026/2125",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro, mediante arrendamiento, del escenario y las estructuras para el control y prensa necesarios para el acto del encendido del alumbrado de navidad y el concierto de Así Canta Jerez en Navidad, que se celebrará el próximo 20 de noviembre.",
+    "TypeCode": "1",
+    "SubTypeCode": "1",
+    "TotalAmount": 18122,
+    "TaxExclusiveAmount": 14977,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B75966028",
+        "PartyName": "EONOS TEAM PRO, S.L.",
+        "TaxExclusiveAmount": 14977,
+        "PayableAmount": 18122
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0fP0kvV3XcQaF6cS8TCh%2FA%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2116; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 2550 EUR; Estado: RES",
+    "title": "Suministro para la sustitución de telones en el salón de actos del Centro Social Blas Infante",
+    "updated": "2026-11-18T12:28:10.479+01:00",
+    "ContractFolderID": "ASUECO 2026/2116",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro para la sustitución de telones en el salón de actos del Centro Social Blas Infante",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 3085,
+    "TaxExclusiveAmount": 2550,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B70736863",
+        "PartyName": "SILUJ ILUMINACIÓN, S.L.U.",
+        "TaxExclusiveAmount": 2550,
+        "PayableAmount": 3085
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jgsxh%2F8VOUa9Hd5zqvq9cg%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2069; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 52 EUR; Estado: RES",
+    "title": "Suministro para el Acto de Reconocimiento de la Personalidad Fast  Track Jerez.",
+    "updated": "2026-11-18T12:27:43.725+01:00",
+    "ContractFolderID": "ASUECO 2026/2069",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro para el Acto de Reconocimiento de la Personalidad Fast  Track Jerez.",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 62,
+    "TaxExclusiveAmount": 52,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "G11610078",
+        "PartyName": "AFANAS JEREZ",
+        "TaxExclusiveAmount": 52,
+        "PayableAmount": 62
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=49FKuqHMn6836J9Lctlsuw%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2084; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 14800 EUR; Estado: RES",
+    "title": "Servicio de campaña de publicidad institucional Noviembre cultural. Medios de televisión.",
+    "updated": "2026-11-18T12:18:13.141+01:00",
+    "ContractFolderID": "ASUECO 2026/2084",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de campaña de publicidad institucional Noviembre cultural. Medios de televisión.",
+    "TypeCode": "2",
+    "SubTypeCode": "13",
+    "TotalAmount": 17908,
+    "TaxExclusiveAmount": 14800,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-11",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B75602169",
+        "PartyName": "PRODUCCIONES MIRA TV, S.L.",
+        "TaxExclusiveAmount": 5000,
+        "PayableAmount": 6050
+      },
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-11",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B56434103",
+        "PartyName": "BAELO PUBLICIDAD Y RELACIONES PÚBLICAS, S.L. (8TV)",
+        "TaxExclusiveAmount": 9800,
+        "PayableAmount": 11858
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=oZrSdIaW0JR%2BF6L2uCfUWg%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2110; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 13500 EUR; Estado: RES",
+    "title": "Servicio de comunicación y posicionamiento estratégico de la ciudad mediante su participación en el especial I+D+i+ Andalucía en el Diario ABC.",
+    "updated": "2026-11-18T12:16:55.925+01:00",
+    "ContractFolderID": "ASUECO 2026/2110",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de comunicación y posicionamiento estratégico de la ciudad mediante su participación en el especial I+D+i+ Andalucía en el Diario ABC.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 16335,
+    "TaxExclusiveAmount": 13500,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B91409904",
+        "PartyName": "DIARIO ABC ANDALUCÍA, S.L.U.",
+        "TaxExclusiveAmount": 13500,
+        "PayableAmount": 16335
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Bbz2JvyfV75QFSeKCRun4Q%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2098; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 3234.45 EUR; Estado: RES",
+    "title": "Suministro de instrumentos para la Banda Municipal de Música de Jerez",
+    "updated": "2026-11-18T12:10:48.449+01:00",
+    "ContractFolderID": "ASUECO 2026/2098",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro de instrumentos para la Banda Municipal de Música de Jerez",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 3913,
+    "TaxExclusiveAmount": 3234,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11947173",
+        "PartyName": "PRIETOMÚSICA, S.L.",
+        "TaxExclusiveAmount": 3234,
+        "PayableAmount": 3913
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FDhbPNOtz55SYrkJkLlFdw%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2133; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 3390 EUR; Estado: RES",
+    "title": "Servicio de venenciadores durante la celebración de la Zambomba BIC",
+    "updated": "2026-11-18T12:03:43.599+01:00",
+    "ContractFolderID": "ASUECO-2026/2133",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de venenciadores durante la celebración de la Zambomba BIC",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 4101,
+    "TaxExclusiveAmount": 3390,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11821915",
+        "PartyName": "VENENCIADORES, S.L.",
+        "TaxExclusiveAmount": 3390,
+        "PayableAmount": 4101
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Qdfft9TrxuGTylGzYmBF9Q%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2088; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 1265 EUR; Estado: RES",
+    "title": "Suministro y colocación de videoportero para puerta entrada peatonal de acceso a la jefatura de policía local.",
+    "updated": "2026-11-18T11:59:50.733+01:00",
+    "ContractFolderID": "ASUECO 2026/2088",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro y colocación de videoportero para puerta entrada peatonal de acceso a la jefatura de policía local.",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 1530,
+    "TaxExclusiveAmount": 1265,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-11",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B22645782",
+        "PartyName": "ESDELMA GESTIÓN, S.L.",
+        "TaxExclusiveAmount": 1265,
+        "PayableAmount": 1530
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=%2FbfHPdPEX4yHCIsjvJ3rhQ%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2081; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 7672.5 EUR; Estado: RES",
+    "title": "Suministro, mediante arrendamiento, del escenario y  los equipos de sonido e iluminación necesarios para el acto de presentación de la pasarela flamenca.",
+    "updated": "2026-11-18T11:47:50.406+01:00",
+    "ContractFolderID": "ASUECO 2026/2081",
+    "DurationMeasure": "2",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro, mediante arrendamiento, del escenario y  los equipos de sonido e iluminación necesarios para el acto de presentación de la pasarela flamenca.",
+    "TypeCode": "1",
+    "SubTypeCode": "1",
+    "TotalAmount": 9283,
+    "TaxExclusiveAmount": 7672,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-11",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "F11751112",
+        "PartyName": "MÁS Q SONIDO, S.C.A., ",
+        "TaxExclusiveAmount": 7672,
+        "PayableAmount": 9283
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=CYqIGncUz4nI8aL3PRS10Q%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2126; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 2438.48 EUR; Estado: RES",
+    "title": "Suministro de dos lonas impresas para promocionar la marca Jerez durante la Navidad",
+    "updated": "2026-11-18T11:44:16.012+01:00",
+    "ContractFolderID": "ASUECO-2026/2126",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro de dos lonas impresas para promocionar la marca Jerez durante la Navidad",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 2950,
+    "TaxExclusiveAmount": 2438,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11827631",
+        "PartyName": "MIDAS PUBLICIDAD, S.L.",
+        "TaxExclusiveAmount": 2438,
+        "PayableAmount": 2950
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=0cvjgHX9dGEkJPJS%2BPS9vg%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2123; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 14990 EUR; Estado: RES",
+    "title": "Servicio de asistencia técnica para la mejora de la capa de interoperabilidad del sistema de información municipal (SIM)",
+    "updated": "2026-11-18T11:40:12.688+01:00",
+    "ContractFolderID": "ASUECO-2026/2123",
+    "DurationMeasure": "2",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de asistencia técnica para la mejora de la capa de interoperabilidad del sistema de información municipal (SIM)",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 18137,
+    "TaxExclusiveAmount": 14990,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B97802383",
+        "PartyName": "Suitable Software Vinfoval, S.L.",
+        "TaxExclusiveAmount": 14990,
+        "PayableAmount": 18137
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JhACd%2BqUpvRxseVhcqrkhw%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2092; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 7526.33 EUR; Estado: RES",
+    "title": "Suministro de libros para la red de bibliotecas de la ciudad",
+    "updated": "2026-11-18T11:11:50.045+01:00",
+    "ContractFolderID": "ASUECO 2026/2092",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro de libros para la red de bibliotecas de la ciudad",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 7827,
+    "TaxExclusiveAmount": 7526,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "F11939568",
+        "PartyName": "LIBRERÍA ALAVERA, S.C.A",
+        "TaxExclusiveAmount": 7526,
+        "PayableAmount": 7827
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pyVnK9Rzl92FlFRHfEzEaw%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2083; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 14840 EUR; Estado: RES",
+    "title": "Servicio de campaña de publicidad institucional Noviembre cultural. Medio de radio.",
+    "updated": "2026-11-18T10:11:07.774+01:00",
+    "ContractFolderID": "ASUECO 2026/2083",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de campaña de publicidad institucional Noviembre cultural. Medio de radio.",
+    "TypeCode": "2",
+    "SubTypeCode": "13",
+    "TotalAmount": 17956,
+    "TaxExclusiveAmount": 14840,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-11",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A28281368",
+        "PartyName": "RADIO POPULAR S.A. COPE",
+        "TaxExclusiveAmount": 14840,
+        "PayableAmount": 17956
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=URjP0OpQm6yHCIsjvJ3rhQ%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2153; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 14867.05 EUR; Estado: RES",
+    "title": "Servicio de redacción de proyectos, estudio básico de seguridad y salud, estudio acústico, y suministro de instalación eléctrica eventual y generadores, en régimen de alquiler, para el acto del encendido del alumbrado de navidad y el concierto \"Así canta Jerez en Navidad\"",
+    "updated": "2026-11-18T10:00:42.058+01:00",
+    "ContractFolderID": "ASUECO-2026/2153",
+    "DurationMeasure": "4",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de redacción de proyectos, estudio básico de seguridad y salud, estudio acústico, y suministro de instalación eléctrica eventual y generadores, en régimen de alquiler, para el acto del encendido del alumbrado de navidad y el concierto \"Así canta Jerez en Navidad\"",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 17989,
+    "TaxExclusiveAmount": 14867,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B24958720",
+        "PartyName": "ORMA ENERGY 2009 S.L.",
+        "TaxExclusiveAmount": 14867,
+        "PayableAmount": 17989
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=DzHqOuikzelrhBlEHQFSKA%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2145; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 5000 EUR; Estado: RES",
+    "title": "Servicio de prestaciones auxiliares, incluyendo la decoración floral, alquiler de aseos portátiles y hospitalidad para los artistas, necesarias para el acto del encendido del alumbrado de navidad y el Concierto \"Así canta Jerez en Navidad\"",
+    "updated": "2026-11-18T09:47:04.171+01:00",
+    "ContractFolderID": "ASUECO-2026/2145",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de prestaciones auxiliares, incluyendo la decoración floral, alquiler de aseos portátiles y hospitalidad para los artistas, necesarias para el acto del encendido del alumbrado de navidad y el Concierto \"Así canta Jerez en Navidad\"",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 6050,
+    "TaxExclusiveAmount": 5000,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B72690027",
+        "PartyName": "GRUPO ON TOUR ENTERTAINMENT, S.L.",
+        "TaxExclusiveAmount": 5000,
+        "PayableAmount": 6050
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jmRv5xM7SH7pxJFXpLZ%2B2A%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2119; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 14900 EUR; Estado: RES",
+    "title": "Servicio de asistencia técnica para la redacción del mapa estratégico de ruido de Jerez",
+    "updated": "2026-11-18T09:36:46.780+01:00",
+    "ContractFolderID": "ASUECO-2026/2119",
+    "DurationMeasure": "3",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de asistencia técnica para la redacción del mapa estratégico de ruido de Jerez",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 18029,
+    "TaxExclusiveAmount": 14900,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11475738",
+        "PartyName": "IBERMAD, MEDIOAMBIENTE Y DESARROLLO, S.L.",
+        "TaxExclusiveAmount": 14900,
+        "PayableAmount": 18029
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=Tj9SzEIfIYI3vLk2DU2Ddg%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2090; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 3628.1 EUR; Estado: RES",
+    "title": "Suministro de  reposición de grupo presión (bombas verticales) en estadio Pedro Garrido.",
+    "updated": "2026-11-19T14:19:06.970+01:00",
+    "ContractFolderID": "ASUECO 2026/2090",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro de  reposición de grupo presión (bombas verticales) en estadio Pedro Garrido.",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 4390,
+    "TaxExclusiveAmount": 3628,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "48885954Y",
+        "PartyName": "JOSÉ GUILLERMO LANZA DAZA",
+        "TaxExclusiveAmount": 3628,
+        "PayableAmount": 4390
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=846os7Ph6CDIGlsa0Wad%2Bw%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2124; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 4826.56 EUR; Estado: RES",
+    "title": "Suministro de frutas y verduras para los animales del centro de conservación de la biodiversidad Zoobotánico Jerez Alberto Durán.",
+    "updated": "2026-11-19T13:21:04.636+01:00",
+    "ContractFolderID": "ASUECO 2026/2124",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro de frutas y verduras para los animales del centro de conservación de la biodiversidad Zoobotánico Jerez Alberto Durán.",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 5019,
+    "TaxExclusiveAmount": 4826,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "28883111X",
+        "PartyName": "ANDRÉS MARÍN MÁRQUEZ",
+        "TaxExclusiveAmount": 4826,
+        "PayableAmount": 5019
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=V2O5DRkFAXLECtSnloz%2BZQ%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2120; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 6144 EUR; Estado: RES",
+    "title": "Servicio de retapizado de butacas del Salón de Actos del centro social Blas Infante.",
+    "updated": "2026-11-19T12:53:08.269+01:00",
+    "ContractFolderID": "ASUECO 2026/2120",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de retapizado de butacas del Salón de Actos del centro social Blas Infante.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 7434,
+    "TaxExclusiveAmount": 6144,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11975810",
+        "PartyName": "TAPICERÍA RENDÓN 1985, S.L.",
+        "TaxExclusiveAmount": 6144,
+        "PayableAmount": 7434
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=UCU3lEB6TJhJ8Trn0ZPzLw%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2118; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 3638 EUR; Estado: RES",
+    "title": "Servicio de  zambomba navideña para los mayores del Servicio de Ayuda a Domicilio.",
+    "updated": "2026-11-19T12:14:50.200+01:00",
+    "ContractFolderID": "ASUECO 2026/2118",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de  zambomba navideña para los mayores del Servicio de Ayuda a Domicilio.",
+    "TypeCode": "2",
+    "SubTypeCode": "17",
+    "TotalAmount": 4001,
+    "TaxExclusiveAmount": 3638,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B67873281",
+        "PartyName": "BAMBÚ Restaurante y Copas, S.L.U.",
+        "TaxExclusiveAmount": 3638,
+        "PayableAmount": 4001
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=v614CbgOhW3kY6rls5tG9A%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2132; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 3000 EUR; Estado: RES",
+    "title": "Campaña de publicidad institucional, Andalucia, escapada de invierno en ABC.",
+    "updated": "2026-11-19T11:49:03.598+01:00",
+    "ContractFolderID": "ASUECO 2026/2132",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Campaña de publicidad institucional, Andalucia, escapada de invierno en ABC.",
+    "TypeCode": "2",
+    "SubTypeCode": "13",
+    "TotalAmount": 3630,
+    "TaxExclusiveAmount": 3000,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B91409904",
+        "PartyName": "DIARIO ABC ANDALUCÍA, S.L.U.",
+        "TaxExclusiveAmount": 3000,
+        "PayableAmount": 3630
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=pZz2e3hq8enE6P%2FuLemXRw%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2130; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 14999.99 EUR; Estado: RES",
+    "title": "Servicio de organización  y producción del concierto, Así canta Jerez en Navidad.",
+    "updated": "2026-11-19T10:43:30.552+01:00",
+    "ContractFolderID": "ASUECO 2026/2130",
+    "DurationMeasure": "3",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de organización  y producción del concierto, Así canta Jerez en Navidad.",
+    "TypeCode": "2",
+    "SubTypeCode": "26",
+    "TotalAmount": 18149,
+    "TaxExclusiveAmount": 14999,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "25351035K",
+        "PartyName": "BELÉN MORALES GONZÁLEZ",
+        "TaxExclusiveAmount": 14999,
+        "PayableAmount": 18149
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cRmq3Njm2BT9pbnDwlaUlg%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2160; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 21999.99 EUR; Estado: RES",
+    "title": "Servicio de contratos menores de actuaciones musicales del concierto, Así canta Jerez en Navidad, que tendrán lugar durante el acto del encendido del alumbrado de Navidad.",
+    "updated": "2026-11-19T10:18:30.162+01:00",
+    "ContractFolderID": "ASUECO 2026/2160",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de contratos menores de actuaciones musicales del concierto, Así canta Jerez en Navidad, que tendrán lugar durante el acto del encendido del alumbrado de Navidad.",
+    "TypeCode": "2",
+    "SubTypeCode": "26",
+    "TotalAmount": 25849,
+    "TaxExclusiveAmount": 21999,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "31724208D",
+        "PartyName": "JESÚS RUIZ CABELLO",
+        "TaxExclusiveAmount": 3500,
+        "PayableAmount": 3850
+      },
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "B72785553",
+        "PartyName": "PERIKIN MUSIC, S.L. ",
+        "TaxExclusiveAmount": 14999,
+        "PayableAmount": 18149
+      },
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "3",
+        "PartyIdentification": "31660501N",
+        "PartyName": "TOMASA GUERRERO CARRASCO, LA MACANITA",
+        "TaxExclusiveAmount": 3500,
+        "PayableAmount": 3850
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=b2MTC5ePjiW5HQrHoP3G5A%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2137; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 4050 EUR; Estado: RES",
+    "title": "Servicio de organización del I Foro de la historia de la gastronomía de Jerez 2026",
+    "updated": "2026-11-20T08:41:05.666+01:00",
+    "ContractFolderID": "ASUECO-2026/2137",
+    "DurationMeasure": "8",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de organización del I Foro de la historia de la gastronomía de Jerez 2026",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 4900,
+    "TaxExclusiveAmount": 4050,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-19",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11842176",
+        "PartyName": "Comunicación, Eventos y Turismo, S.L.",
+        "TaxExclusiveAmount": 4050,
+        "PayableAmount": 4900
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=11v9J3XdG6sIYE3ZiZ%2BxmQ%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2143; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 5892.56 EUR; Estado: RES",
+    "title": "Patrocinio de evento Palante Fest.",
+    "updated": "2026-11-19T17:49:13.585+01:00",
+    "ContractFolderID": "ASUECO 2026/2143",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Patrocinio de evento Palante Fest.",
+    "TypeCode": "2",
+    "SubTypeCode": "26",
+    "TotalAmount": 7130,
+    "TaxExclusiveAmount": 5892,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-19",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "G21751771",
+        "PartyName": "Asociación  Cultural  LA ESCENA",
+        "TaxExclusiveAmount": 5892,
+        "PayableAmount": 7130
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=EImoAtU5%2BulrSd8H4b2soA%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2117; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 2150 EUR; Estado: RES",
+    "title": "Suministro, mediante arrendamiento, de los equipos de sonido necesarios para el acto de la lectura del manifiesto en defensa del arte Flamenco con motivo de la semana del Flamenco.",
+    "updated": "2026-11-19T17:22:22.176+01:00",
+    "ContractFolderID": "ASUECO 2026/2117",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro, mediante arrendamiento, de los equipos de sonido necesarios para el acto de la lectura del manifiesto en defensa del arte Flamenco con motivo de la semana del Flamenco.",
+    "TypeCode": "1",
+    "SubTypeCode": "1",
+    "TotalAmount": 2601,
+    "TaxExclusiveAmount": 2150,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "F11751112",
+        "PartyName": "MÁS Q SONIDO, S.C.A.",
+        "TaxExclusiveAmount": 2150,
+        "PayableAmount": 2601
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=JWUZT%2BbqpG4kJPJS%2BPS9vg%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2112; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 3950 EUR; Estado: RES",
+    "title": "Suministro de 1.000 panderetas medianas personalizadas con logo para la celebración de la zambomba BIC.",
+    "updated": "2026-11-19T17:10:16.838+01:00",
+    "ContractFolderID": "ASUECO 2026/2112",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro de 1.000 panderetas medianas personalizadas con logo para la celebración de la zambomba BIC.",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 4779,
+    "TaxExclusiveAmount": 3950,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11968740",
+        "PartyName": "TESEO IMPRESIÓN, S.L.U.",
+        "TaxExclusiveAmount": 3950,
+        "PayableAmount": 4779
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=k38kqzF%2F76SFQ%2FlhRK79lA%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2172; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 14950 EUR; Estado: RES",
+    "title": "Patrocinio de la XXXVIII Asamblea General de Consejos Reguladores Vitivinícolas.",
+    "updated": "2026-11-23T12:49:04.082+01:00",
+    "ContractFolderID": "ASUECO 2026/2172",
+    "DurationMeasure": "5",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Patrocinio de la XXXVIII Asamblea General de Consejos Reguladores Vitivinícolas.",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 18089,
+    "TaxExclusiveAmount": 14950,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-19",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "Q1171002G",
+        "PartyName": "CONSEJO REGULADOR DD.O. \"JEREZ-XERES-SHERRY, \"MANZANILLA - SANLUCAR DE BARRAMEDA\" Y \"VINAGRE DE JEREZ",
+        "TaxExclusiveAmount": 14950,
+        "PayableAmount": 18089
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yXEJwWEW7YTgL1BHd3qjQA%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2163; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 14876.03 EUR; Estado: RES",
+    "title": "Servicio de revisión anual, verificación y sustitución de extintores, y de revisión y puesta a punto de las instalaciones de protección contra incendios, en los colegios público de Jerez de la Frontera.",
+    "updated": "2026-11-23T12:02:12.626+01:00",
+    "ContractFolderID": "ASUECO 2026/2163",
+    "DurationMeasure": "3",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de revisión anual, verificación y sustitución de extintores, y de revisión y puesta a punto de las instalaciones de protección contra incendios, en los colegios público de Jerez de la Frontera.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 18000,
+    "TaxExclusiveAmount": 14876,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-19",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11848389",
+        "PartyName": "SIANSES SISTEMAS ANDALUCES DE SEGURIDAD, S.L.",
+        "TaxExclusiveAmount": 14876,
+        "PayableAmount": 18000
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OtigNeVet6310HRJw8TEnQ%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2141; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 468 EUR; Estado: RES",
+    "title": "Servicio de  Mantenimiento del sistema contra incendio de Juventud Sala Paul.",
+    "updated": "2026-11-23T11:29:19.630+01:00",
+    "ContractFolderID": "ASUECO 2026/2141",
+    "DurationMeasure": "3",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de  Mantenimiento del sistema contra incendio de Juventud Sala Paul.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 566,
+    "TaxExclusiveAmount": 468,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-19",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B92979277",
+        "PartyName": "SIPHO OROZCO, S.L.",
+        "TaxExclusiveAmount": 468,
+        "PayableAmount": 566
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=d%2FfhFbA6jVh9Zh%2FyRJgM8w%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2139; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 2600 EUR; Estado: RES",
+    "title": "Servicios técnicos sonido e iluminación programación musical navideña.",
+    "updated": "2026-11-23T11:16:22.008+01:00",
+    "ContractFolderID": "ASUECO 2026/2139",
+    "DurationMeasure": "2",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicios técnicos sonido e iluminación programación musical navideña.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 3146,
+    "TaxExclusiveAmount": 2600,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-19",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "32061420H",
+        "PartyName": "Sergio Núñez Sobral",
+        "TaxExclusiveAmount": 2600,
+        "PayableAmount": 3146
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=A9WcNQlw7JXECtSnloz%2BZQ%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2173; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 30000.95 EUR; Estado: RES",
+    "title": "Instalación eléctrica y telecomunicaciones para digitalización de aula de examen teórico DGT. en calle Rublo. Ciudad del Transporte",
+    "updated": "2026-11-23T10:14:35.749+01:00",
+    "ContractFolderID": "ASUECO 2026/2173",
+    "DurationMeasure": "14",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Instalación eléctrica y telecomunicaciones para digitalización de aula de examen teórico DGT. en calle Rublo. Ciudad del Transporte",
+    "TypeCode": "3",
+    "SubTypeCode": "4500",
+    "TotalAmount": 36301,
+    "TaxExclusiveAmount": 30000,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-19",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11918984",
+        "PartyName": "EJOC2004, S.L.",
+        "TaxExclusiveAmount": 30000,
+        "PayableAmount": 36301
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=sZslrllEDd3gL1BHd3qjQA%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2142; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 296 EUR; Estado: RES",
+    "title": "Sustitución de mangueras del sistema contraincendio de Sala Paúl",
+    "updated": "2026-11-23T09:48:27.678+01:00",
+    "ContractFolderID": "ASUECO 2026/2142",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Sustitución de mangueras del sistema contraincendio de Sala Paúl",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 358,
+    "TaxExclusiveAmount": 296,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-19",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B92979277",
+        "PartyName": "SIPHO OROZCO, S.L.",
+        "TaxExclusiveAmount": 296,
+        "PayableAmount": 358
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=OOFlWRem9YDLIx6q1oPaMg%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2171; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 545.31 EUR; Estado: RES",
+    "title": "Contrato basado en acuerdo marco para el servicio de coordinación en materia de seguridad y salud en fase de ejecución de las obras de Ejecución de cerramiento en las instalaciones deportivas de San Telmo.",
+    "updated": "2026-11-23T08:27:53.952+01:00",
+    "ContractFolderID": "ASUECO 2026/2171",
+    "DurationMeasure": "2",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Contrato basado en acuerdo marco para el servicio de coordinación en materia de seguridad y salud en fase de ejecución de las obras de Ejecución de cerramiento en las instalaciones deportivas de San Telmo.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 689,
+    "TaxExclusiveAmount": 545,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-19",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A40007460",
+        "PartyName": "OCA INSPECCIÓN, CONTROL Y PREVENCIÓN S.A.",
+        "TaxExclusiveAmount": 545,
+        "PayableAmount": 659
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=FU%2FW96bmdcktm4eBPtV6eQ%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2162; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 38790 EUR; Estado: RES",
+    "title": "Ejecución de cerramiento en las instalaciones deportivas de San Telmo.",
+    "updated": "2026-11-23T08:20:39.061+01:00",
+    "ContractFolderID": "ASUECO 2026/2162",
+    "DurationMeasure": "2",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Ejecución de cerramiento en las instalaciones deportivas de San Telmo.",
+    "TypeCode": "3",
+    "SubTypeCode": "4500",
+    "TotalAmount": 46935,
+    "TaxExclusiveAmount": 38790,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-19",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11886835",
+        "PartyName": "MONTAJES ANEROL, S.L.",
+        "TaxExclusiveAmount": 38790,
+        "PayableAmount": 46935
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=wnZ5JzQ0nfQ%2B1TMyIiZmzw%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2195; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 10000 EUR; Estado: RES",
+    "title": "Suministro  de la iluminación del campo de futbol de San Telmo y pistas de pádel del complejo deportivo La Granja",
+    "updated": "2026-11-25T10:27:14.098+01:00",
+    "ContractFolderID": "ASUECO 2026/2195",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro  de la iluminación del campo de futbol de San Telmo y pistas de pádel del complejo deportivo La Granja",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 12100,
+    "TaxExclusiveAmount": 10000,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B13564596",
+        "PartyName": "MARTATOR INSURANCE, S.L.",
+        "TaxExclusiveAmount": 10000,
+        "PayableAmount": 12100
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=cNBoR4tJ4OQ%2B1TMyIiZmzw%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2186; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 809.57 EUR; Estado: RES",
+    "title": "Suministro de equipo autónomo por baterías para el sistema de alarmas instalado en el edificio sito en calle Ancha, 5.",
+    "updated": "2026-11-25T10:08:09.772+01:00",
+    "ContractFolderID": "ASUECO 2026/2186",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro de equipo autónomo por baterías para el sistema de alarmas instalado en el edificio sito en calle Ancha, 5.",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 979,
+    "TaxExclusiveAmount": 809,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B56922073",
+        "PartyName": "ALARMAS 365, S.L.",
+        "TaxExclusiveAmount": 809,
+        "PayableAmount": 979
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=i9wQvPT1TEaS81gZFETWmA%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2147; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 2250 EUR; Estado: RES",
+    "title": "Servicio necesario para  acto de la lectura del manifiesto en defensa del Arte Flamenco con motivo de la Semana del Flamenco.",
+    "updated": "2026-11-24T13:50:16.763+01:00",
+    "ContractFolderID": "ASUECO 2026/2147",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio necesario para  acto de la lectura del manifiesto en defensa del Arte Flamenco con motivo de la Semana del Flamenco.",
+    "TypeCode": "2",
+    "SubTypeCode": "17",
+    "TotalAmount": 2475,
+    "TaxExclusiveAmount": 2250,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-16",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B10577146",
+        "PartyName": "ANTONIO CELEBRACIONES Y EVENTOS, S.L.",
+        "TaxExclusiveAmount": 2250,
+        "PayableAmount": 2475
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=jV2idZzI5Ph%2FR5QFTlaM4A%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2157; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 2999.88 EUR; Estado: RES",
+    "title": "Seguro de Responsabilidad Civil para las actividades y eventos deportivos organizados por el servicio de Deportes.",
+    "updated": "2026-11-26T14:18:15.246+01:00",
+    "ContractFolderID": "ASUECO 2026/2157",
+    "DurationMeasure": "3",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Seguro de Responsabilidad Civil para las actividades y eventos deportivos organizados por el servicio de Deportes.",
+    "TypeCode": "2",
+    "SubTypeCode": "6",
+    "TotalAmount": 2999,
+    "TaxExclusiveAmount": 2999,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "G08171407",
+        "PartyName": "FIATC MUTUA DE SEGUROS Y REASEGUROS",
+        "TaxExclusiveAmount": 2999,
+        "PayableAmount": 2999
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=2r7Sdi17oPXLIx6q1oPaMg%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2152; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 3854 EUR; Estado: RES",
+    "title": "Servicio de revisión de los sistemas de lucha contra incendios en las instalaciones deportivas municipales.",
+    "updated": "2026-11-26T13:35:55.055+01:00",
+    "ContractFolderID": "ASUECO 2026/2152",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de revisión de los sistemas de lucha contra incendios en las instalaciones deportivas municipales.",
+    "TypeCode": "2",
+    "SubTypeCode": "1",
+    "TotalAmount": 4663,
+    "TaxExclusiveAmount": 3854,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11916178",
+        "PartyName": "GRUPO JEALSA SPAIN, S.L",
+        "TaxExclusiveAmount": 3854,
+        "PayableAmount": 4663
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=MAaZAvBYSltJ8Trn0ZPzLw%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2140; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 1330.6 EUR; Estado: RES",
+    "title": "Servicio de Taller de Repostería y Fiesta joven con motivo de la celebración del XXIII Ciclo de Actos de la Discapacidad",
+    "updated": "2026-11-26T12:37:13.785+01:00",
+    "ContractFolderID": "ASUECO-2026/2140",
+    "DurationMeasure": "8",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de Taller de Repostería y Fiesta joven con motivo de la celebración del XXIII Ciclo de Actos de la Discapacidad",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 1600,
+    "TaxExclusiveAmount": 1330,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11739620",
+        "PartyName": "SENDA ANIMACIÓN SOCIOCULTURAL Y Gestión Ocio y Tiempo Libre S. XXI, S.L.",
+        "TaxExclusiveAmount": 1330,
+        "PayableAmount": 1600
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=AF%2FwnB4g3DV%2FR5QFTlaM4A%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2134; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 9217.84 EUR; Estado: RES",
+    "title": "Servicio de seguros para las cabalgatas de Cartero Real y Reyes Magos",
+    "updated": "2026-11-26T12:22:29.152+01:00",
+    "ContractFolderID": "ASUECO-2026/2134",
+    "DurationMeasure": "2",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de seguros para las cabalgatas de Cartero Real y Reyes Magos",
+    "TypeCode": "2",
+    "SubTypeCode": "6",
+    "TotalAmount": 9217,
+    "TaxExclusiveAmount": 9217,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A28013050",
+        "PartyName": "CAJA DE SEGUROS REUNIDOS, Compañía de Seguros y Reaseguros, S.A",
+        "TaxExclusiveAmount": 9217,
+        "PayableAmount": 9217
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=iX5mJX7nqr0wYTJJ03sHog%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2144; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 7740 EUR; Estado: RES",
+    "title": "Suministro, mediante alquiler, de tractores con conductor para las cabalgatas del Cartero Real y de los Reyes Magos",
+    "updated": "2026-11-26T11:12:21.107+01:00",
+    "ContractFolderID": "ASUECO 2026/2144",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro, mediante alquiler, de tractores con conductor para las cabalgatas del Cartero Real y de los Reyes Magos",
+    "TypeCode": "1",
+    "SubTypeCode": "1",
+    "TotalAmount": 9365,
+    "TaxExclusiveAmount": 7740,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11696507",
+        "PartyName": "ECOTRACTOR DEL SUR, S.L.",
+        "TaxExclusiveAmount": 7740,
+        "PayableAmount": 9365
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=q2lkbTNYageFlFRHfEzEaw%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2146; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 242.28 EUR; Estado: RES",
+    "title": "Suministro de Detector óptico y señalización del sistema contra incendios en centro municipal de mayores Sur.",
+    "updated": "2026-11-26T09:56:06.092+01:00",
+    "ContractFolderID": "ASUECO 2026/2146",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro de Detector óptico y señalización del sistema contra incendios en centro municipal de mayores Sur.",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 293,
+    "TaxExclusiveAmount": 242,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11679685",
+        "PartyName": "RUIZ SISTEMAS, S.L.",
+        "TaxExclusiveAmount": 242,
+        "PayableAmount": 293
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=GcbHa02%2FBwusNfRW6APEDw%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2191; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 4626.73 EUR; Estado: RES",
+    "title": "Suministro e instalación de elevador hidráulico en las piscinas Arquitecto José Laguillo",
+    "updated": "2026-11-27T12:38:52.050+01:00",
+    "ContractFolderID": "ASUECO-2026/2191",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro e instalación de elevador hidráulico en las piscinas Arquitecto José Laguillo",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 5089,
+    "TaxExclusiveAmount": 4626,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B29899432",
+        "PartyName": "SOLUDE, S.L.",
+        "TaxExclusiveAmount": 4626,
+        "PayableAmount": 5089
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ePapVJTGaTjN3k3tjedSGw%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2212; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 11500 EUR; Estado: RES",
+    "title": "Servicio de publicidad y comunicación institucional en el libro de cocina 2026 con motivo de la celebración de Jerez como Capital Española de la Gastronomía 2026",
+    "updated": "2026-11-27T12:09:12.374+01:00",
+    "ContractFolderID": "ASUECO-2026/2212",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de publicidad y comunicación institucional en el libro de cocina 2026 con motivo de la celebración de Jerez como Capital Española de la Gastronomía 2026",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 13915,
+    "TaxExclusiveAmount": 11500,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A28281368",
+        "PartyName": "RADIO POPULAR, S.A. ",
+        "TaxExclusiveAmount": 11500,
+        "PayableAmount": 13915
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=ENR91Knomr4ZDGvgaZEVxQ%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2190; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 14990 EUR; Estado: RES",
+    "title": "Servicio de publicidad y comunicación institucional destinada a promocionar el proyecto Jerez Connected",
+    "updated": "2026-11-27T10:58:28.543+01:00",
+    "ContractFolderID": "ASUECO-2026/2190",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de publicidad y comunicación institucional destinada a promocionar el proyecto Jerez Connected",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 18137,
+    "TaxExclusiveAmount": 14990,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A79102331",
+        "PartyName": "UNIDAD EDITORIAL, S.A.",
+        "TaxExclusiveAmount": 14990,
+        "PayableAmount": 18137
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=eftcZ9PtPP5%2BF6L2uCfUWg%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2187; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 701.8 EUR; Estado: RES",
+    "title": "Suministro, mediante adquisición, de tetrápodos para Policía Local",
+    "updated": "2026-11-27T10:53:21.871+01:00",
+    "ContractFolderID": "ASUECO 2026/2187",
+    "DurationMeasure": "7",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro, mediante adquisición, de tetrápodos para Policía Local",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 849,
+    "TaxExclusiveAmount": 701,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11668878",
+        "PartyName": "FERRETERÍA XEREZ, S.L.",
+        "TaxExclusiveAmount": 701,
+        "PayableAmount": 849
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=M%2Bn5nw1p9ipVYjgxA4nMUw%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2182; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 1500 EUR; Estado: RES",
+    "title": "Servicio de asistencia técnica para el montaje de las obras artísticas de la exposición del Arte del Nacimiento",
+    "updated": "2026-11-27T10:39:10.314+01:00",
+    "ContractFolderID": "ASUECO-2026/2182",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de asistencia técnica para el montaje de las obras artísticas de la exposición del Arte del Nacimiento",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 1500,
+    "TaxExclusiveAmount": 1500,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "G11664414",
+        "PartyName": "Asociación de Belenistas de Jerez",
+        "TaxExclusiveAmount": 1500,
+        "PayableAmount": 1500
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=XOFqyI19Njbs%2BnLj3vAg5A%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2181; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 2050 EUR; Estado: RES",
+    "title": "Sustitución de la pantalla del Salón de Actos del Centro Social Blas Infante",
+    "updated": "2026-11-27T10:25:30.489+01:00",
+    "ContractFolderID": "ASUECO-2026/2181",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Sustitución de la pantalla del Salón de Actos del Centro Social Blas Infante",
+    "TypeCode": "1",
+    "SubTypeCode": "2",
+    "TotalAmount": 2480,
+    "TaxExclusiveAmount": 2050,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B98429616",
+        "PartyName": "TOSSAL PRODUCCIONES S.L.",
+        "TaxExclusiveAmount": 2050,
+        "PayableAmount": 2480
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=k5sToT75H1lJ8Trn0ZPzLw%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2188; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 14900 EUR; Estado: RES",
+    "title": "Servicio de cuatro experiencias personalizadas de realidad virtual (VR) para favorecer la inclusión y la participación de personas con discapacidad",
+    "updated": "2026-11-27T10:16:22.990+01:00",
+    "ContractFolderID": "ASUECO-2026/2188",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de cuatro experiencias personalizadas de realidad virtual (VR) para favorecer la inclusión y la participación de personas con discapacidad",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 18029,
+    "TaxExclusiveAmount": 14900,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B72463631",
+        "PartyName": "MINIFUNKIDS, S.L.",
+        "TaxExclusiveAmount": 14900,
+        "PayableAmount": 18029
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=YqLrvxr8H27LIx6q1oPaMg%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2178; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 1065 EUR; Estado: RES",
+    "title": "Suministro, mediante arrendamiento, de los equipos de sonido necesarios para las actuaciones musicales con motivo del acto benéfico de recogida alimentos para la campaña de Navidad",
+    "updated": "2026-11-27T09:53:43.051+01:00",
+    "ContractFolderID": "ASUECO-2026/2178",
+    "DurationMeasure": "1",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Suministro, mediante arrendamiento, de los equipos de sonido necesarios para las actuaciones musicales con motivo del acto benéfico de recogida alimentos para la campaña de Navidad",
+    "TypeCode": "1",
+    "SubTypeCode": "1",
+    "TotalAmount": 1288,
+    "TaxExclusiveAmount": 1065,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "75866435S",
+        "PartyName": "MANUEL MORALES GONZÁLEZ",
+        "TaxExclusiveAmount": 1065,
+        "PayableAmount": 1288
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=7%2BmjCjwmYWH%2B3JAijKO%2Bkg%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2158; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 12450 EUR; Estado: RES",
+    "title": "Servicio de transporte de libros del legado de José Manuel Caballero Bonald",
+    "updated": "2026-11-27T08:20:38.504+01:00",
+    "ContractFolderID": "ASUECO-2026/2158",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de transporte de libros del legado de José Manuel Caballero Bonald",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 15064,
+    "TaxExclusiveAmount": 12450,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B72283120",
+        "PartyName": "ARTETRANS SERVICIOS INTEGRALES, S.L.U.",
+        "TaxExclusiveAmount": 12450,
+        "PayableAmount": 15064
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=N4JpR6XiNOiOUi78BmzhOQ%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2176; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 3253.67 EUR; Estado: RES",
+    "title": "Servicio de reparación del mecanismo de apertura y cierre de cortina del Palacio Municipal de Deportes",
+    "updated": "2026-11-27T08:15:40.801+01:00",
+    "ContractFolderID": "ASUECO-2026/2176",
+    "DurationMeasure": "15",
+    "unitCode": "DAY",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de reparación del mecanismo de apertura y cierre de cortina del Palacio Municipal de Deportes",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 3936,
+    "TaxExclusiveAmount": 3253,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B11681988",
+        "PartyName": "GESMACONT, S.L.U.",
+        "TaxExclusiveAmount": 3253,
+        "PayableAmount": 3936
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=1wwL1WUNF5acTfjQf3USOg%3D%3D",
+    "summary": "Id licitación: ASUECO-2026/2150; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 2750 EUR; Estado: RES",
+    "title": "Servicio de marcaje de las pistas de baloncesto en las instalaciones deportivas municipales",
+    "updated": "2026-11-26T14:38:44.051+01:00",
+    "ContractFolderID": "ASUECO-2026/2150",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de marcaje de las pistas de baloncesto en las instalaciones deportivas municipales",
+    "TypeCode": "2",
+    "SubTypeCode": "27",
+    "TotalAmount": 3327,
+    "TaxExclusiveAmount": 2750,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "B73222630",
+        "PartyName": "SINTRA APLICACIONES Y SERVICIOS DE PINTURA, S.L.",
+        "TaxExclusiveAmount": 2750,
+        "PayableAmount": 3327
+      }
+    ]
+  },
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=kBSlFnTCKqAkJPJS%2BPS9vg%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/2161; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 14250 EUR; Estado: RES",
+    "title": "Servicio asistencia técnica para evaluación intermedia Agenda Urbana Jerez 2030.",
+    "updated": "2026-11-30T09:50:52.699+01:00",
+    "ContractFolderID": "ASUECO 2026/2161",
+    "DurationMeasure": "2",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio asistencia técnica para evaluación intermedia Agenda Urbana Jerez 2030.",
+    "TypeCode": "2",
+    "SubTypeCode": "11",
+    "TotalAmount": 17242,
+    "TaxExclusiveAmount": 14250,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-11-23",
+        "ReceivedTenderQuantity": "1",
+        "PartyIdentification": "A63141170",
+        "PartyName": "D'ALEPH INICIATIVAS Y ORGANIZACIÓN, S.A.",
+        "TaxExclusiveAmount": 14250,
+        "PayableAmount": 17242
+      }
+    ]
+  }
+]

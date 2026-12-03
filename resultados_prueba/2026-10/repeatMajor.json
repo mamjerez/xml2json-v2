@@ -1,0 +1,57 @@
+[
+  {
+    "link": "https://contrataciondelestado.es/wps/poc?uri=deeplink:detalle_licitacion&idEvl=yt6YIYSEELAaF6cS8TCh%2FA%3D%3D",
+    "summary": "Id licitación: ASUECO 2026/1692; Órgano de Contratación: Junta de Gobierno Local del Ayuntamiento de Jerez; Importe: 9000 EUR; Estado: RES",
+    "title": "Servicio de difusión de la campaña publicitaria de promoción \"Feria del libro de Jerez\", en medios televisivos.",
+    "updated": "2026-10-16T08:35:47.540+02:00",
+    "ContractFolderID": "ASUECO 2026/1692",
+    "DurationMeasure": "1",
+    "unitCode": "MON",
+    "ContractFolderStatusCode": "RES",
+    "Name": "Servicio de difusión de la campaña publicitaria de promoción \"Feria del libro de Jerez\", en medios televisivos.",
+    "TypeCode": "2",
+    "SubTypeCode": "13",
+    "TotalAmount": 10890,
+    "TaxExclusiveAmount": 9000,
+    "ProcedureCode": "6",
+    "UrgencyCode": "1",
+    "arrayTenderResult": [
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-09-30",
+        "ReceivedTenderQuantity": "4",
+        "PartyIdentification": "B92573385",
+        "PartyName": "COMUNICACIÓN Y SERVICIOS 101, S.L.",
+        "TaxExclusiveAmount": 1000,
+        "PayableAmount": 1210
+      },
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-09-30",
+        "ReceivedTenderQuantity": "4",
+        "PartyIdentification": "B11673803",
+        "PartyName": "ALCESTES , SL.",
+        "TaxExclusiveAmount": 3600,
+        "PayableAmount": 4356
+      },
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-09-30",
+        "ReceivedTenderQuantity": "4",
+        "PartyIdentification": "B56434103",
+        "PartyName": "BAELO PUBLICIDAD Y RELACIONES PÚBLICAS, S.L. (8TV)",
+        "TaxExclusiveAmount": 2000,
+        "PayableAmount": 2420
+      },
+      {
+        "ResultCode": "8",
+        "AwardDate": "2026-09-30",
+        "ReceivedTenderQuantity": "4",
+        "PartyIdentification": "B75602169",
+        "PartyName": "PRODUCCIONES MIRA TV, S.L.",
+        "TaxExclusiveAmount": 2400,
+        "PayableAmount": 2904
+      }
+    ]
+  }
+]
